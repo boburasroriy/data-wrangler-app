@@ -1,0 +1,963 @@
+emp_id,name,department,gender,age,salary,hire_date,performance_score,city,is_active
+EMP-5000,Thomas Smith,HR,Female,23.0,450000.0,2018-01-02,Average,San Diego,False
+EMP-5001,Richard Smith,Marketing,Male,57.0,380000.0,2017-10-15,Average,Los Angeles,False
+EMP-5002,Jessica Williams,Marketing,Male,31.0,8000.0,2016-04-08,Good,Philadelphia,True
+EMP-5003,Richard Williams,Marketing,Male,40.0,77933.1,2019-07-06,Below Average,San Antonio,True
+EMP-5004,Patricia Brown,Legal,Male,26.0,81988.78,2016-03-06,Excellent,Houston,True
+EMP-5005,John Anderson,Sales,Female,27.0,64719.53,2022-01-15,Good,San Antonio,True
+EMP-5006,Jennifer Smith,HR,Female,23.0,60967.94,2022-07-17,Good,New York,True
+EMP-5007,Karen Thomas,Operations,Male,45.0,48086.55,2023-01-09,Below Average,Chicago,True
+EMP-5008,Charles Hernandez,Finance,Male,57.0,61904.72,2016-10-19,Average,Phoenix,True
+EMP-5009,Sara Miller,Product,Female,23.0,96599.78,2019-05-04,Below Average,San Antonio,True
+EMP-5010,Michael Jones,  engineering  ,Female,51.0,61833.62,2016-02-27,Excellent,Los Angeles,True
+EMP-5011,Patricia Taylor,HR,Female,60.0,55049.36,2017-04-24,Good,San Antonio,False
+EMP-5012,James Thomas,Finance,Female,45.0,64917.84,2020-02-24,Good,New York,True
+EMP-5013,Robert Davis,Marketing,Male,24.0,53177.6,2019-07-25,Excellent,Philadelphia,False
+EMP-5014,Linda Lee,Product,Female,22.0,89993.63,2022-09-19,Excellent,Philadelphia,False
+EMP-5015,Lisa Smith,MARKETING,Female,34.0,64434.19,2021-02-16,Good,San Diego,True
+EMP-5016,Michael Davis,HR,Female,30.0,59685.23,2017-11-24,Good,San Diego,True
+EMP-5017,Jennifer Jones,Operations,Non-binary,42.0,39213.98,2022-02-12,Average,Houston,True
+EMP-5018,Mary Martin,Marketing,Female,61.0,59450.12,2015-05-27,,Houston,True
+EMP-5019,Sarah Wilson,Operations,Male,37.0,62953.23,2021-04-14,,Phoenix,True
+EMP-5020,Ahmed Martin,Legal,male,49.0,78457.74,2017-04-29,Average,Houston,True
+EMP-5021,John Garcia,Sales,Non-binary,59.0,74899.98,2020-04-13,Average,San Antonio,True
+EMP-5022,Patricia Garcia,Product,Female,58.0,84797.45,2016-01-13,Poor,Phoenix,True
+EMP-5023,Ali Brown,Finance,Female,39.0,76734.07,2016-08-02,Excellent,Houston,True
+EMP-5024,Lisa Thomas,Legal,Female,31.0,99868.34,2016-10-05,Average,San Diego,True
+EMP-5025,Lisa Johnson,HR,Female,54.0,59777.59,2016-04-21,excellent,Philadelphia,False
+EMP-5026,Karen Davis,HR,Female,43.0,58572.99,2020-11-08,Average,Chicago,True
+EMP-5027,Susan Johnson,Sales,,57.0,68714.49,2021-08-31,Good,Philadelphia,False
+EMP-5028,Patricia Williams,Engineering,Male,41.0,84771.11,2017-05-14,Good,Chicago,True
+EMP-5029,Mary Martin,Marketing,Male,44.0,61748.32,2016-06-10,Excellent,San Diego,False
+EMP-5030,Mary Brown,Product,Female,48.0,72529.56,2017-12-18,Excellent,Philadelphia,True
+EMP-5031,Ahmed Anderson,Finance,Female,27.0,82035.95,2022-02-20,Average,Chicago,True
+EMP-5032,Ali Smith,HR,Male,34.0,59771.38,2018-05-25,Average,New York,True
+EMP-5033,Ahmed Jones,Product,Male,54.0,82714.48,2023-01-25,Excellent,Los Angeles,False
+EMP-5034,Barbara Davis,Finance,Female,49.0,72169.79,2021-12-14,Average,San Diego,True
+EMP-5035,Joseph Smith,Product,Male,23.0,74644.69,2018-08-31,Good,Houston,True
+EMP-5036,Ali Williams,Sales,Female,33.0,67490.91,2015-08-01,Below Average,Philadelphia,False
+EMP-5037,Linda Lee,Marketing,Female,33.0,56783.82,2020-06-04,Good,Philadelphia,True
+EMP-5038,Thomas Moore,Product,Male,51.0,,2021-04-03,Average,Houston,True
+EMP-5039,Jessica Martin,Marketing,Male,53.0,65478.04,2017-12-30,Average,Los Angeles,True
+EMP-5040,Robert Anderson,Legal,Male,55.0,119300.77,2018-09-05,Average,Phoenix,True
+EMP-5041,Sarah Wilson,Finance,Female,34.0,102952.4,2020-02-06,Average,Philadelphia,True
+EMP-5042,Robert Thomas,Product,Female,35.0,103381.04,2016-09-25,Below Average,Philadelphia,True
+EMP-5043,Karen Martin,Product,Female,34.0,80974.74,2022-04-26,Excellent,Los Angeles,False
+EMP-5044,Linda Thomas,Operations,Male,57.0,62008.61,2020-07-30,Good,Houston,False
+EMP-5045,Barbara Anderson,Engineering,Male,46.0,114266.51,2022-04-26,Excellent,New York,True
+EMP-5046,John Moore,Engineering,Female,31.0,77314.25,2016-09-02,Excellent,Houston,True
+EMP-5047,Charles Moore,HR,Male,33.0,72422.46,2021-05-31,Good,San Diego,True
+EMP-5048,Susan Thomas,Legal,Male,22.0,109037.54,2017-01-05,Average,Philadelphia,True
+EMP-5049,Susan Garcia,Engineering,,45.0,92238.43,2018-01-11,Good,Philadelphia,True
+EMP-5050,Ahmed Garcia,HR,Female,33.0,62016.89,2021-05-11,Average,San Diego,True
+EMP-5051,Fatima Jones,Engineering,Male,57.0,105852.69,2019-11-12,Average,New York,True
+EMP-5052,Thomas Wilson,Sales,Female,60.0,76173.75,2015-12-25,Excellent,Los Angeles,True
+EMP-5053,Sara Taylor,Engineering,Female,24.0,93600.24,2022-06-21,Average,New York,True
+EMP-5054,John Williams,Sales,Male,41.0,72602.0,2020-06-21,Average,Chicago,False
+EMP-5055,Michael Garcia,Finance,Female,40.0,61682.05,2022-01-27,Average,Phoenix,False
+EMP-5056,James Lee,Marketing,Male,49.0,68558.1,2020-12-30,Good,San Diego,True
+EMP-5057,Karen Brown,Legal,Male,57.0,87601.07,2016-03-15,Good,New York,True
+EMP-5058,Ali Moore,Engineering,Male,51.0,83547.55,2022-08-21,,Phoenix,False
+EMP-5059,Mary Jones,Marketing,Female,43.0,39841.41,2016-09-07,Good,Los Angeles,True
+EMP-5060,John Brown,Sales,Male,58.0,67203.79,2017-08-28,Average,Houston,True
+EMP-5061,Barbara Thomas,HR,Female,55.0,63249.37,2020-07-07,Good,Chicago,False
+EMP-5062,Richard Martin,Legal,Female,51.0,94210.31,2018-04-21,,Houston,True
+EMP-5063,Lisa Jones,Sales,Male,,69783.37,2023-03-12,Average,Phoenix,True
+EMP-5064,Thomas Moore,Operations,Male,33.0,70437.02,2020-11-16,Average,Philadelphia,True
+EMP-5065,David Jones,Product,Male,52.0,82987.05,2021-02-15,Average,San Antonio,True
+EMP-5066,Mary Wilson,Marketing,Female,33.0,,2018-04-16,Good,Chicago,True
+EMP-5067,John Williams,Legal,Female,58.0,58106.36,2021-03-13,Average,Philadelphia,True
+EMP-5068,Jennifer Davis,Finance,Male,45.0,84882.71,2017-09-17,Excellent,New York,True
+EMP-5069,Michael Smith,Operations,Female,52.0,63209.19,2021-12-12,Good,Philadelphia,True
+EMP-5070,Linda Thomas,Finance,Female,49.0,72659.62,2019-08-20,Excellent,Houston,True
+EMP-5071,Lisa Johnson,HR,Female,59.0,50668.66,2015-07-07,Good,Houston,True
+EMP-5072,Charles Thomas,Engineering,Male,45.0,109275.02,2020-07-16,Good,Phoenix,True
+EMP-5073,Sara Brown,Marketing,Female,49.0,67353.9,2022-10-04,Average,Houston,True
+EMP-5074,Patricia Garcia,Marketing,Male,59.0,57797.93,2017-03-21,Average,San Diego,True
+EMP-5075,Jennifer Martin,Marketing,Female,54.0,73318.61,2015-04-29,Good,New York,True
+EMP-5076,Linda Jones,Marketing,Female,25.0,54457.69,2021-04-15,Excellent,Los Angeles,True
+EMP-5077,James Hernandez,Marketing,Female,29.0,87217.61,2017-10-15,Average,San Diego,False
+EMP-5078,Sara Garcia,Finance,Male,,85413.25,2015-07-13,Average,Los Angeles,True
+EMP-5079,Thomas Williams,Legal,Male,27.0,86307.5,2015-02-02,Poor,Philadelphia,True
+EMP-5080,William Davis,Legal,Male,61.0,68616.91,2015-04-02,Poor,Philadelphia,True
+EMP-5081,Fatima Anderson,Legal,Female,36.0,110678.96,2016-02-29,Good,Los Angeles,True
+EMP-5082,Linda Wilson,Engineering,Female,56.0,121791.81,2020-01-29,Good,Los Angeles,True
+EMP-5083,Michael Brown,Legal,Male,57.0,75218.34,2017-04-06,Below Average,Philadelphia,True
+EMP-5084,John Brown,Marketing,Male,54.0,62181.12,2019-08-12,Good,San Antonio,True
+EMP-5085,Susan Thomas,Engineering,Male,49.0,101907.26,2021-10-26,Excellent,Los Angeles,True
+EMP-5086,Karen Taylor,Sales,Male,22.0,61273.57,2020-01-03,Good,San Antonio,False
+EMP-5087,Linda Williams,Finance,Female,36.0,75967.34,2022-04-25,Average,San Antonio,True
+EMP-5088,John Miller,Engineering,Female,54.0,89534.16,2015-10-06,Good,Philadelphia,True
+EMP-5089,Linda Martin,Marketing,Female,58.0,60849.53,2015-09-16,Good,Phoenix,False
+EMP-5090,James Anderson,HR,Male,49.0,52984.77,2015-12-25,Good,Philadelphia,True
+EMP-5091,Charles Brown,Legal,Female,39.0,65595.22,2016-03-07,Below Average,New York,True
+EMP-5092,Thomas Williams,HR,Female,35.0,49082.13,2015-09-18,Below Average,Phoenix,True
+EMP-5093,Ali Smith,HR,Male,47.0,54594.03,2019-12-28,Excellent,Philadelphia,True
+EMP-5094,Linda Hernandez,Sales,Female,32.0,96540.97,2021-09-12,Good,Philadelphia,True
+EMP-5095,Joseph Garcia,Engineering,Female,53.0,64536.09,2021-11-24,Average,New York,True
+EMP-5096,Susan Garcia,Product,Female,48.0,96672.57,2021-01-19,Average,San Antonio,False
+EMP-5097,Richard Thomas,Product,Male,44.0,75478.41,2018-02-24,Average,Phoenix,True
+EMP-5098,Jennifer Lee,Operations,Male,32.0,58785.97,2018-01-23,Excellent,San Diego,True
+EMP-5099,Sara Jones,HR,Female,55.0,60549.38,2020-06-20,Average,Philadelphia,True
+EMP-5100,Richard Taylor,HR,Female,60.0,54824.39,2018-06-08,Good,New York,True
+EMP-5101,William Jones,Sales,Male,40.0,71624.17,2018-09-27,Good,Chicago,True
+EMP-5102,Jennifer Miller,Operations,Male,35.0,68100.74,2019-05-19,Poor,Los Angeles,True
+EMP-5103,Susan Jones,Operations,Male,49.0,62250.59,2021-02-23,Average,Philadelphia,False
+EMP-5104,Lisa Anderson,Sales,Female,24.0,70160.87,2017-11-09,Good,New York,True
+EMP-5105,Joseph Moore,Legal,Female,61.0,90103.52,2022-07-26,Excellent,Los Angeles,True
+EMP-5106,James Anderson,Operations,Male,56.0,65380.2,2021-11-14,Good,Philadelphia,True
+EMP-5107,John Jones,Marketing,Male,25.0,81991.54,2019-09-05,Good,Phoenix,False
+EMP-5108,Susan Brown,Legal,Male,37.0,97247.28,2019-12-19,Average,San Antonio,True
+EMP-5109,Mary Wilson,Operations,Male,52.0,57842.89,2018-07-03,Good,San Antonio,True
+EMP-5110,Sarah Johnson,Marketing,Female,51.0,84757.42,2015-06-14,Below Average,San Diego,True
+EMP-5111,William Lee,Sales,Female,32.0,65325.54,2015-09-06,Average,Los Angeles,True
+EMP-5112,Karen Hernandez,Legal,Female,56.0,75017.94,2015-08-03,Poor,San Diego,True
+EMP-5113,Robert Jones,Engineering,Female,48.0,86572.76,2021-04-16,,San Diego,True
+EMP-5114,Robert Taylor,HR,Male,,54634.41,2018-03-10,Good,San Antonio,True
+EMP-5115,Jessica Taylor,Product,Male,55.0,95619.82,2022-09-10,Good,San Antonio,True
+EMP-5116,Robert Jones,Sales,Female,33.0,53176.98,2019-07-24,Average,Phoenix,True
+EMP-5117,Fatima Garcia,Finance,Female,52.0,89651.31,2021-06-05,,Chicago,True
+EMP-5118,Susan Moore,Product,Female,28.0,80395.25,2016-01-02,Poor,San Antonio,True
+EMP-5119,Mary Williams,Legal,Female,37.0,93205.65,2022-11-30,Excellent,Phoenix,True
+EMP-5120,Lisa Thomas,Legal,Male,53.0,107184.88,2020-04-03,Poor,Los Angeles,True
+EMP-5121,Robert Davis,Finance,Female,25.0,83811.19,2022-01-07,Good,Houston,True
+EMP-5122,Joseph Moore,Product,Male,33.0,82046.41,2021-07-09,Average,San Diego,True
+EMP-5123,James Smith,Sales,Male,50.0,56450.73,2021-02-09,Excellent,Chicago,True
+EMP-5124,Karen Thomas,Product,Male,28.0,73765.45,2021-09-25,Average,San Antonio,True
+EMP-5125,Lisa Wilson,HR,Female,29.0,62394.78,2016-07-04,Average,New York,True
+EMP-5126,John Williams,Operations,Male,42.0,55092.2,2017-04-13,Average,San Diego,True
+EMP-5127,James Thomas,Finance,Male,47.0,51848.28,2022-12-30,Below Average,Philadelphia,True
+EMP-5128,Lisa Taylor,Sales,Male,56.0,65497.74,2015-02-09,Good,Phoenix,True
+EMP-5129,Fatima Johnson,Operations,Male,29.0,80858.54,2021-02-04,Below Average,New York,True
+EMP-5130,Jessica Miller,Finance,Female,43.0,76662.85,2023-01-07,Good,Chicago,True
+EMP-5131,Sarah Moore,Product,Female,27.0,75848.54,2022-10-07,Good,Los Angeles,True
+EMP-5132,Karen Davis,Operations,Female,52.0,59220.77,2021-11-23,Average,Phoenix,True
+EMP-5133,William Jones,HR,Male,23.0,72261.17,2015-10-21,Good,New York,True
+EMP-5134,Michael Garcia,HR,Female,43.0,52793.99,2017-07-02,Average,Phoenix,True
+EMP-5135,Karen Hernandez,Product,Female,56.0,62412.72,2022-10-23,Good,Chicago,True
+EMP-5136,Mary Miller,Sales,Male,61.0,74110.52,2019-09-10,Average,Houston,True
+EMP-5137,Joseph Johnson,Operations,Male,22.0,66583.04,2020-12-17,Good,San Diego,True
+EMP-5138,David Jones,Operations,Male,28.0,48680.33,2016-01-24,Good,Phoenix,True
+EMP-5139,Ahmed Johnson,Product,Male,45.0,91520.13,2021-04-29,Good,Philadelphia,True
+EMP-5140,Charles Lee,Marketing,Female,40.0,,2021-06-02,Below Average,San Antonio,False
+EMP-5141,Susan Thomas,Operations,Female,30.0,79726.67,2018-09-09,,Los Angeles,False
+EMP-5142,Jessica Williams,Marketing,Female,44.0,61065.41,2019-01-05,Good,Philadelphia,True
+EMP-5143,Jennifer Hernandez,Operations,Female,49.0,69685.16,2018-11-19,Below Average,Philadelphia,True
+EMP-5144,Jennifer Williams,Operations,Female,26.0,68931.7,2020-05-05,Good,Los Angeles,True
+EMP-5145,David Hernandez,Operations,Female,37.0,72177.32,2016-04-22,Good,Philadelphia,True
+EMP-5146,Karen Hernandez,Legal,Male,54.0,78192.97,2022-05-22,Good,San Diego,True
+EMP-5147,Karen Davis,Marketing,Female,23.0,64842.45,2016-07-11,Good,San Diego,True
+EMP-5148,Patricia Martin,Legal,Male,45.0,99833.4,2015-02-10,Average,Philadelphia,True
+EMP-5149,Karen Garcia,Sales,Male,38.0,66267.22,2016-08-17,Good,Los Angeles,True
+EMP-5150,John Garcia,HR,Male,43.0,64486.69,2016-01-05,Excellent,Los Angeles,True
+EMP-5151,Ali Anderson,Engineering,Male,33.0,112610.14,2019-02-08,Good,New York,True
+EMP-5152,William Brown,Finance,Male,25.0,80708.4,2015-11-04,,Los Angeles,True
+EMP-5153,Barbara Miller,Engineering,Male,52.0,104403.31,2021-10-23,Good,San Antonio,True
+EMP-5154,Karen Moore,Sales,Female,41.0,65295.78,2021-07-16,Good,Houston,True
+EMP-5155,Michael Garcia,Operations,Male,55.0,52050.09,2019-03-27,Good,Los Angeles,False
+EMP-5156,Ahmed Taylor,Operations,Female,32.0,69300.19,2022-02-09,Good,Chicago,True
+EMP-5157,Sara Lee,Marketing,Female,36.0,70147.0,2019-03-13,Good,Phoenix,True
+EMP-5158,Jessica Davis,Legal,Male,53.0,135660.22,2022-11-13,Good,Los Angeles,True
+EMP-5159,Jessica Miller,HR,Female,27.0,64464.26,2022-12-04,Average,San Diego,True
+EMP-5160,Barbara Davis,Marketing,Female,51.0,74284.05,2020-12-20,Good,Philadelphia,True
+EMP-5161,Richard Garcia,Operations,Female,32.0,54228.39,2018-03-20,Good,Phoenix,True
+EMP-5162,Ali Thomas,Operations,Female,38.0,66372.83,2019-01-04,Below Average,Philadelphia,True
+EMP-5163,Jessica Jones,HR,Male,45.0,46128.88,2020-12-07,Average,Houston,True
+EMP-5164,David Lee,Finance,Female,22.0,88290.48,2022-06-23,Good,Phoenix,True
+EMP-5165,Sara Johnson,Finance,Male,29.0,88468.99,2021-09-30,Excellent,Phoenix,True
+EMP-5166,Joseph Martin,Operations,Male,45.0,68307.58,2017-04-05,Good,San Diego,True
+EMP-5167,Sarah Anderson,Legal,Male,58.0,87504.59,2020-01-20,Average,Philadelphia,True
+EMP-5168,Thomas Davis,Legal,Male,47.0,70377.6,2022-06-27,Good,Chicago,True
+EMP-5169,Susan Jones,Marketing,Female,36.0,85616.9,2015-06-21,Poor,Houston,True
+EMP-5170,David Garcia,Engineering,Male,46.0,105896.57,2019-06-23,Below Average,Houston,True
+EMP-5171,Linda Lee,Engineering,Female,40.0,92607.58,2018-05-02,,Phoenix,True
+EMP-5172,Linda Martin,Sales,Male,22.0,64523.25,2017-01-30,Average,Houston,True
+EMP-5173,Robert Taylor,Finance,Female,31.0,82951.92,2015-10-22,Good,San Antonio,True
+EMP-5174,William Hernandez,Product,Female,23.0,80295.09,2022-09-18,Excellent,San Diego,True
+EMP-5175,Linda Lee,HR,Female,34.0,65435.88,2022-02-03,Below Average,San Antonio,False
+EMP-5176,Mary Johnson,Sales,Female,46.0,51916.2,2016-07-30,Good,Phoenix,True
+EMP-5177,Karen Brown,Finance,Female,53.0,87720.02,2022-09-10,Average,Houston,True
+EMP-5178,Fatima Thomas,Product,Female,61.0,94438.43,2017-01-13,Excellent,San Antonio,True
+EMP-5179,Susan Wilson,Finance,Male,59.0,105201.3,2015-03-24,Average,Chicago,True
+EMP-5180,Fatima Wilson,Sales,Female,40.0,64226.35,2019-08-08,Good,Phoenix,True
+EMP-5181,Robert Taylor,Legal,Male,24.0,98817.59,2015-08-15,Average,Houston,True
+EMP-5182,Patricia Brown,Product,Male,52.0,68123.67,2022-01-19,Average,Philadelphia,True
+EMP-5183,Robert Hernandez,Legal,Female,38.0,,2021-02-16,Good,Los Angeles,True
+EMP-5184,John Anderson,HR,Female,51.0,41248.95,2015-11-21,Good,Phoenix,True
+EMP-5185,John Martin,Marketing,Male,56.0,82515.11,2018-04-08,Below Average,New York,True
+EMP-5186,Lisa Garcia,HR,Male,40.0,51021.94,2019-06-18,Poor,New York,True
+EMP-5187,John Martin,Marketing,Male,27.0,72800.28,2020-08-04,Average,Houston,True
+EMP-5188,Charles Taylor,Marketing,Male,23.0,64586.14,2022-11-13,Below Average,Philadelphia,True
+EMP-5189,Ahmed Taylor,HR,Male,59.0,65401.62,2016-02-28,Average,Phoenix,True
+EMP-5190,Joseph Williams,Legal,Male,50.0,94278.98,2022-06-18,Excellent,New York,True
+EMP-5191,Lisa Thomas,Operations,,28.0,72849.34,2017-08-10,Average,Los Angeles,True
+EMP-5192,Jessica Davis,HR,Female,27.0,58499.83,2022-05-01,Average,New York,True
+EMP-5193,James Johnson,Product,Male,26.0,88784.32,2023-02-13,Good,New York,False
+EMP-5194,Thomas Davis,Marketing,Female,57.0,68327.34,2016-01-28,Good,Houston,False
+EMP-5195,Richard Brown,Sales,Female,55.0,71936.43,2022-10-26,Average,Houston,True
+EMP-5196,Ali Thomas,Sales,Female,47.0,83014.03,2015-10-08,Good,San Diego,True
+EMP-5197,Susan Wilson,Finance,Male,26.0,99410.38,2022-11-09,Good,San Antonio,True
+EMP-5198,Lisa Lee,Product,Female,35.0,74188.9,2020-12-11,Good,Phoenix,True
+EMP-5199,Mary Miller,HR,Non-binary,51.0,69900.13,2019-04-28,Below Average,Chicago,True
+EMP-5200,Ahmed Smith,Legal,Female,34.0,93832.04,2021-10-12,Good,Chicago,True
+EMP-5201,David Hernandez,Product,Female,30.0,79473.15,2019-01-11,Excellent,Houston,True
+EMP-5202,Ali Martin,HR,Female,36.0,63909.66,2017-02-07,Excellent,San Diego,True
+EMP-5203,Sara Jones,Product,Male,41.0,74900.62,2018-12-23,Good,San Diego,True
+EMP-5204,Ahmed Wilson,Product,Female,35.0,87199.63,2017-03-28,Good,Chicago,True
+EMP-5205,Barbara Williams,HR,Male,43.0,67737.92,2016-04-28,Average,Los Angeles,True
+EMP-5206,John Hernandez,Marketing,Female,33.0,75411.94,2020-09-26,Below Average,New York,False
+EMP-5207,Robert Taylor,Engineering,Female,43.0,97605.68,2018-12-14,Good,Los Angeles,True
+EMP-5208,Barbara Johnson,Marketing,Male,60.0,74011.89,2022-07-27,Below Average,New York,True
+EMP-5209,David Wilson,HR,Male,61.0,52368.46,2019-01-25,Average,Chicago,True
+EMP-5210,Karen Martin,Engineering,Male,47.0,94441.33,2023-01-21,Below Average,Los Angeles,True
+EMP-5211,Barbara Lee,Sales,Female,28.0,72294.87,2018-05-02,Good,Philadelphia,True
+EMP-5212,Susan Garcia,HR,Male,49.0,37120.61,2022-12-22,Below Average,Houston,True
+EMP-5213,Barbara Garcia,Sales,Male,55.0,72219.39,2016-12-10,Below Average,San Diego,True
+EMP-5214,Sara Garcia,Operations,Male,26.0,68372.33,2019-10-27,Excellent,San Diego,False
+EMP-5215,Patricia Smith,Finance,Male,56.0,73765.62,2016-10-18,Average,New York,True
+EMP-5216,Richard Thomas,Finance,Female,,75218.34,2021-04-30,Good,San Antonio,True
+EMP-5217,David Jones,Operations,Female,60.0,54655.92,2021-12-30,Average,Houston,True
+EMP-5218,Linda Martin,Finance,Male,23.0,92472.76,2016-07-16,Average,Houston,True
+EMP-5219,Mary Miller,HR,Female,38.0,44888.73,2022-12-30,Good,Houston,True
+EMP-5220,Sara Williams,Marketing,Male,28.0,69194.22,2019-11-18,Average,Los Angeles,True
+EMP-5221,Thomas Anderson,Finance,Female,22.0,67870.83,2021-03-27,Poor,San Diego,True
+EMP-5222,Charles Wilson,Engineering,Male,43.0,115586.08,2022-06-05,Good,San Diego,True
+EMP-5223,Karen Moore,Engineering,Female,23.0,112703.78,2015-07-26,Below Average,New York,True
+EMP-5224,Linda Garcia,Sales,Male,25.0,67224.01,2023-02-24,Average,Philadelphia,True
+EMP-5225,Jessica Davis,Marketing,Male,53.0,63819.47,2023-01-02,Good,Phoenix,True
+EMP-5226,Lisa Miller,Legal,Female,27.0,131868.15,2023-01-21,Below Average,San Antonio,True
+EMP-5227,Robert Williams,Marketing,Male,31.0,63616.41,2022-03-21,Excellent,New York,True
+EMP-5228,Michael Miller,HR,Female,55.0,53807.97,2017-04-15,Average,San Antonio,True
+EMP-5229,Ahmed Miller,Operations,Female,48.0,52138.79,2019-08-28,Excellent,Phoenix,True
+EMP-5230,John Wilson,HR,Non-binary,45.0,44241.17,2016-02-04,Average,Philadelphia,True
+EMP-5231,Joseph Martin,Legal,Non-binary,42.0,74923.91,2015-06-14,,Phoenix,True
+EMP-5232,Linda Lee,Engineering,Male,35.0,96193.85,2018-09-23,Good,New York,True
+EMP-5233,Michael Lee,Marketing,Female,48.0,52987.38,2018-06-29,Average,Los Angeles,True
+EMP-5234,Lisa Anderson,Sales,Male,60.0,69702.84,2017-07-04,Average,Houston,True
+EMP-5235,Sara Anderson,Sales,Female,34.0,74328.03,2017-11-02,Good,New York,True
+EMP-5236,Sarah Thomas,Finance,Male,31.0,73475.1,2015-07-26,Good,Houston,True
+EMP-5237,Thomas Wilson,Marketing,Female,35.0,54800.14,2017-06-16,Average,New York,True
+EMP-5238,Lisa Garcia,Finance,Male,22.0,71653.37,2016-04-13,Excellent,Los Angeles,False
+EMP-5239,Joseph Jones,Operations,Male,49.0,58442.11,2022-04-27,Good,Philadelphia,True
+EMP-5240,Lisa Jones,Operations,Male,39.0,73549.12,2020-02-26,Good,Phoenix,True
+EMP-5241,Richard Hernandez,Legal,Male,34.0,59930.04,2018-01-26,Poor,Chicago,False
+EMP-5242,William Taylor,Engineering,Female,53.0,124844.89,2016-01-13,Poor,New York,True
+EMP-5243,Ali Martin,Operations,Male,33.0,69520.94,2019-11-20,Excellent,Philadelphia,True
+EMP-5244,Sara Miller,Operations,Female,48.0,72392.0,2016-12-02,Average,San Diego,False
+EMP-5245,Fatima Moore,Legal,Female,57.0,111168.82,2015-06-04,Average,Phoenix,True
+EMP-5246,Ali Lee,Marketing,Male,44.0,65988.18,2016-01-26,Average,Philadelphia,True
+EMP-5247,Richard Smith,Engineering,Female,26.0,102501.22,2017-01-23,Poor,Chicago,True
+EMP-5248,Susan Garcia,Legal,Female,34.0,94941.61,2021-05-08,Poor,Houston,True
+EMP-5249,Karen Thomas,Operations,Female,59.0,54646.64,2021-06-29,Average,Phoenix,True
+EMP-5250,Jessica Hernandez,Marketing,Male,53.0,69288.33,2021-04-08,Average,San Diego,True
+EMP-5251,William Brown,Legal,Male,59.0,71239.92,2015-03-12,Below Average,San Antonio,True
+EMP-5252,James Brown,Operations,Female,60.0,62733.89,2019-12-04,Excellent,Phoenix,True
+EMP-5253,Jessica Anderson,Finance,Male,40.0,69260.36,2015-01-24,Good,San Antonio,True
+EMP-5254,Jennifer Anderson,Legal,Male,61.0,85687.67,2015-10-23,Below Average,Phoenix,False
+EMP-5255,Karen Johnson,Finance,Female,43.0,92183.01,2015-09-23,Excellent,Houston,True
+EMP-5256,Ali Brown,Sales,Male,28.0,71108.61,2019-02-09,Good,New York,False
+EMP-5257,Sarah Miller,Engineering,Female,43.0,103295.21,2021-06-08,Good,San Antonio,True
+EMP-5258,Charles Anderson,Sales,Male,46.0,56871.89,2015-02-14,Good,Houston,True
+EMP-5259,Ahmed Miller,Operations,Male,61.0,58397.94,2019-07-01,Good,Los Angeles,True
+EMP-5260,Joseph Taylor,Marketing,Female,34.0,77110.24,2022-05-14,Good,New York,True
+EMP-5261,Thomas Brown,Marketing,Female,55.0,44845.45,2015-06-13,Good,San Diego,True
+EMP-5262,Charles Jones,Engineering,Female,54.0,86374.14,2021-11-13,Poor,San Diego,True
+EMP-5263,Karen Martin,HR,Female,53.0,47425.18,2022-09-07,Below Average,Phoenix,True
+EMP-5264,James Brown,Product,Female,44.0,75306.16,2019-07-10,Good,San Antonio,True
+EMP-5265,Richard Smith,Operations,Female,57.0,62632.07,2016-12-14,Average,Phoenix,True
+EMP-5266,Ahmed Johnson,Engineering,Male,25.0,112973.39,2017-12-06,Average,Houston,False
+EMP-5267,Barbara Garcia,HR,Female,23.0,61541.69,2017-08-03,Good,Houston,False
+EMP-5268,James Taylor,Operations,Male,38.0,70229.58,2015-03-26,Average,Chicago,False
+EMP-5269,Charles Lee,Engineering,Female,47.0,90403.08,2016-01-20,Good,San Antonio,True
+EMP-5270,Linda Garcia,Legal,Female,24.0,105733.89,2015-01-29,Below Average,Chicago,False
+EMP-5271,Patricia Martin,Marketing,Female,26.0,59683.95,2019-02-02,Average,New York,True
+EMP-5272,Sarah Davis,HR,Female,26.0,52897.2,2022-02-05,Below Average,Houston,False
+EMP-5273,Michael Lee,Legal,Male,41.0,100048.07,2022-02-25,Good,Houston,True
+EMP-5274,Linda Brown,Legal,Male,25.0,72046.32,2021-11-08,Good,San Diego,True
+EMP-5275,Patricia Lee,Engineering,Female,34.0,113361.79,2016-07-08,Good,Los Angeles,True
+EMP-5276,Sarah Miller,Legal,Female,33.0,82115.51,2015-10-05,Good,Philadelphia,True
+EMP-5277,Richard Jones,Product,Male,61.0,76208.5,2020-02-29,Below Average,Philadelphia,True
+EMP-5278,Barbara Taylor,Legal,Male,51.0,90683.72,2020-04-08,Good,San Antonio,True
+EMP-5279,Charles Garcia,Legal,Female,34.0,80151.4,2019-08-31,Below Average,Chicago,True
+EMP-5280,Ali Davis,Sales,Male,60.0,77446.65,2017-08-25,Below Average,Chicago,True
+EMP-5281,Patricia Miller,Sales,Female,23.0,60794.97,2018-07-17,Below Average,Chicago,True
+EMP-5282,Charles Moore,Engineering,Female,22.0,70151.76,2022-07-13,Average,Chicago,True
+EMP-5283,John Garcia,HR,Male,27.0,51842.99,2017-04-04,Average,New York,False
+EMP-5284,Fatima Miller,Sales,Male,57.0,65326.32,2022-08-24,,Chicago,False
+EMP-5285,Patricia Smith,Marketing,Female,26.0,50657.57,2020-01-31,Good,Chicago,True
+EMP-5286,Sarah Lee,Product,Female,42.0,,2016-12-30,Good,San Diego,False
+EMP-5287,Thomas Thomas,Product,Male,,73912.72,2015-09-16,Poor,Houston,True
+EMP-5288,Sara Smith,Legal,Male,28.0,53973.48,2020-04-29,Excellent,Chicago,True
+EMP-5289,Joseph Garcia,Sales,Male,42.0,92951.66,2022-10-25,Good,Philadelphia,False
+EMP-5290,Jennifer Anderson,Engineering,Non-binary,49.0,118600.6,2022-06-17,Average,Los Angeles,True
+EMP-5291,Sara Martin,HR,Female,49.0,60401.29,2022-09-11,Poor,Philadelphia,True
+EMP-5292,Susan Thomas,Engineering,Male,41.0,87218.97,2015-08-19,Excellent,Houston,True
+EMP-5293,Lisa Martin,Sales,Female,60.0,53999.68,2022-08-30,Good,New York,True
+EMP-5294,Michael Wilson,Finance,Female,24.0,79544.48,2015-06-16,Good,Houston,True
+EMP-5295,Susan Garcia,Sales,Male,61.0,63172.44,2018-05-04,Excellent,Chicago,True
+EMP-5296,Patricia Miller,Sales,Male,50.0,82287.04,2016-12-15,Excellent,New York,True
+EMP-5297,Lisa Johnson,Sales,Female,53.0,74179.86,2021-12-15,Good,Philadelphia,True
+EMP-5298,Michael Garcia,Legal,Female,23.0,82020.22,2018-11-27,Average,New York,True
+EMP-5299,Thomas Anderson,Engineering,Female,31.0,101139.61,2021-05-25,Good,Los Angeles,True
+EMP-5300,Charles Moore,Legal,Male,37.0,90513.87,2017-06-26,Good,Los Angeles,False
+EMP-5301,Karen Davis,Finance,Female,53.0,72289.05,2015-10-04,Average,New York,False
+EMP-5302,John Jones,Finance,Female,58.0,78123.02,2017-11-26,,Philadelphia,True
+EMP-5303,Joseph Lee,Operations,Male,53.0,67930.05,2020-11-19,Good,Phoenix,True
+EMP-5304,Michael Moore,Engineering,Non-binary,45.0,108154.65,2019-06-07,Below Average,Houston,True
+EMP-5305,Susan Johnson,Legal,Female,33.0,76717.14,2021-11-08,Average,Chicago,False
+EMP-5306,Thomas Jones,Sales,Female,26.0,69147.83,2016-12-24,Average,Chicago,True
+EMP-5307,Robert Lee,HR,Female,37.0,38388.76,2022-02-14,Poor,Phoenix,True
+EMP-5308,Richard Wilson,Finance,Male,27.0,59540.89,2019-01-27,Excellent,Chicago,False
+EMP-5309,Fatima Miller,Product,Male,37.0,84432.86,2021-04-07,Average,Houston,True
+EMP-5310,Linda Jones,Marketing,Female,48.0,83625.27,2017-05-20,Good,Los Angeles,True
+EMP-5311,Ali Hernandez,Finance,Male,31.0,105688.69,2018-04-08,Average,San Antonio,True
+EMP-5312,Karen Thomas,Product,Male,58.0,82740.46,2016-05-15,Excellent,Phoenix,True
+EMP-5313,Linda Miller,Marketing,Male,52.0,68249.05,2022-05-09,Average,Phoenix,False
+EMP-5314,Michael Smith,Operations,Female,26.0,58682.51,2015-07-22,Average,Houston,True
+EMP-5315,David Wilson,Marketing,Female,59.0,62565.36,2017-08-22,Good,Los Angeles,True
+EMP-5316,Jennifer Williams,Finance,Male,41.0,63473.5,2020-03-11,Below Average,Los Angeles,True
+EMP-5317,Thomas Jones,HR,Male,44.0,57242.35,2022-10-12,Average,Philadelphia,True
+EMP-5318,Richard Wilson,Finance,Male,46.0,79711.99,2021-04-07,Below Average,Philadelphia,True
+EMP-5319,David Johnson,Engineering,Female,49.0,92917.93,2022-07-17,Average,Houston,True
+EMP-5320,Karen Moore,Marketing,Male,55.0,64613.86,2019-12-06,,San Antonio,True
+EMP-5321,Karen Anderson,Product,Female,,92958.08,2022-05-28,Average,San Antonio,True
+EMP-5322,Ali Anderson,Marketing,Female,43.0,,2015-01-30,Good,Los Angeles,True
+EMP-5323,Jennifer Taylor,Sales,Male,54.0,78646.75,2015-04-14,Average,San Antonio,True
+EMP-5324,Linda Jones,Product,Female,51.0,75541.89,2015-11-03,Below Average,Phoenix,True
+EMP-5325,Thomas Lee,Sales,Male,26.0,83428.52,2021-10-11,Good,Phoenix,True
+EMP-5326,Sarah Miller,Finance,Male,59.0,79622.68,2016-10-16,Below Average,San Antonio,True
+EMP-5327,Ahmed Garcia,HR,Male,43.0,35266.41,2018-01-27,Excellent,New York,False
+EMP-5328,John Miller,Engineering,Male,30.0,96960.68,2022-06-15,,Phoenix,False
+EMP-5329,Jennifer Thomas,Operations,Male,57.0,75632.52,2020-01-23,Average,Houston,True
+EMP-5330,Barbara Moore,Finance,Male,39.0,72809.75,2021-06-21,Below Average,Los Angeles,True
+EMP-5331,Lisa Johnson,Product,Male,45.0,85911.29,2015-09-25,Excellent,San Antonio,True
+EMP-5332,Lisa Johnson,Product,Male,55.0,79464.16,2018-03-10,Below Average,San Antonio,True
+EMP-5333,Lisa Brown,Engineering,Female,53.0,91994.17,2022-01-02,Below Average,Houston,True
+EMP-5334,Robert Smith,Finance,Male,44.0,92348.08,2018-02-24,Good,Los Angeles,True
+EMP-5335,Jennifer Moore,Sales,Female,22.0,58687.55,2016-08-11,Average,San Diego,False
+EMP-5336,Richard Lee,Marketing,Male,35.0,61426.14,2015-03-23,Excellent,San Diego,True
+EMP-5337,John Smith,Product,Female,32.0,89157.55,2016-12-17,Good,San Diego,True
+EMP-5338,Fatima Wilson,Engineering,Female,41.0,109606.47,2022-02-14,Average,Phoenix,True
+EMP-5339,David Johnson,Finance,Male,38.0,70916.79,2023-01-10,Below Average,Phoenix,True
+EMP-5340,Ali Jones,Marketing,Female,24.0,80060.06,2020-11-11,Good,Houston,True
+EMP-5341,Linda Williams,Finance,Female,50.0,75331.42,2021-08-19,Good,Chicago,True
+EMP-5342,Barbara Martin,Marketing,Male,27.0,57409.75,2019-12-21,Average,San Diego,True
+EMP-5343,Michael Moore,Legal,Male,36.0,92113.29,2021-07-02,Average,New York,True
+EMP-5344,James Wilson,HR,Male,24.0,42069.07,2016-09-02,Good,San Antonio,True
+EMP-5345,Barbara Taylor,Marketing,Male,37.0,66237.27,2020-01-30,Good,San Antonio,True
+EMP-5346,James Davis,Legal,Male,30.0,93813.98,2017-03-31,,Phoenix,True
+EMP-5347,William Lee,Marketing,Female,47.0,60746.28,2019-12-13,Below Average,San Diego,True
+EMP-5348,Patricia Anderson,Operations,Female,55.0,71133.32,2017-08-24,Good,Philadelphia,True
+EMP-5349,Patricia Taylor,Marketing,Male,48.0,68156.83,2018-05-24,Good,San Antonio,False
+EMP-5350,Michael Miller,Legal,Female,46.0,105813.71,2015-06-23,Excellent,Phoenix,True
+EMP-5351,Karen Jones,Sales,Male,55.0,64045.86,2021-07-19,Excellent,Chicago,True
+EMP-5352,Ahmed Brown,Operations,Female,30.0,68224.66,2017-12-17,Good,Phoenix,True
+EMP-5353,Lisa Jones,Operations,Female,50.0,58974.74,2017-01-15,,Chicago,True
+EMP-5354,Thomas Johnson,Finance,Male,50.0,65149.01,2022-05-25,Average,Los Angeles,False
+EMP-5355,Barbara Davis,Legal,Female,49.0,86181.97,2015-07-31,Average,New York,True
+EMP-5356,James Davis,Finance,Male,24.0,80278.24,2017-12-16,Below Average,Los Angeles,True
+EMP-5357,William Lee,Marketing,Male,30.0,92025.74,2022-05-16,Good,New York,False
+EMP-5358,Linda Garcia,Finance,Female,49.0,76929.61,2022-08-10,Good,Chicago,True
+EMP-5359,Linda Wilson,Operations,Female,53.0,30000.0,2023-01-12,Good,Philadelphia,True
+EMP-5360,Richard Taylor,HR,Female,42.0,53034.93,2019-09-05,Poor,Phoenix,True
+EMP-5361,David Taylor,Finance,Female,40.0,79504.79,2020-08-29,Good,San Antonio,True
+EMP-5362,Lisa Martin,Engineering,Male,56.0,88191.77,2018-08-25,Average,Phoenix,True
+EMP-5363,Susan Lee,Sales,Female,42.0,78236.45,2022-09-18,Excellent,San Diego,True
+EMP-5364,Karen Hernandez,Legal,Non-binary,33.0,99993.6,2016-10-14,Average,New York,True
+EMP-5365,Fatima Johnson,Sales,Female,23.0,79387.22,2019-04-14,Excellent,Chicago,True
+EMP-5366,Jessica Moore,Marketing,Female,37.0,58411.59,2015-10-11,,San Antonio,True
+EMP-5367,William Anderson,Legal,Male,57.0,92914.85,2020-01-24,Average,Houston,True
+EMP-5368,Charles Wilson,Engineering,Male,51.0,94629.76,2016-06-26,Below Average,Chicago,True
+EMP-5369,Ahmed Lee,Engineering,Female,25.0,78617.0,2020-06-13,Average,Los Angeles,False
+EMP-5370,Michael Davis,Engineering,Male,53.0,84822.41,2021-06-03,Below Average,Houston,True
+EMP-5371,Linda Brown,Marketing,Male,28.0,64047.35,2017-02-09,Good,Phoenix,False
+EMP-5372,Linda Garcia,Engineering,Male,48.0,126921.63,2015-12-11,,Houston,True
+EMP-5373,Lisa Brown,Sales,Male,50.0,54620.3,2018-09-03,Average,New York,False
+EMP-5374,Patricia Brown,Sales,Female,55.0,71883.6,2019-12-12,Average,Phoenix,True
+EMP-5375,Ahmed Taylor,Product,Male,57.0,70396.43,2019-05-18,Good,New York,False
+EMP-5376,James Wilson,Sales,Female,32.0,59974.9,2020-04-27,Good,San Antonio,True
+EMP-5377,Fatima Martin,Finance,Female,42.0,98915.97,2017-05-26,,New York,True
+EMP-5378,Susan Taylor,Sales,Female,27.0,49568.12,2015-06-22,Excellent,Chicago,True
+EMP-5379,Jessica Smith,Operations,Female,61.0,61151.68,2022-05-27,Below Average,Los Angeles,True
+EMP-5380,Linda Moore,Engineering,Female,52.0,95764.62,2020-03-24,Average,Chicago,False
+EMP-5381,Ahmed Jones,Sales,Female,33.0,59506.18,2016-06-09,Average,Phoenix,True
+EMP-5382,Richard Williams,Marketing,Female,48.0,69365.49,2017-07-10,Excellent,Philadelphia,True
+EMP-5383,Robert Anderson,Sales,Male,56.0,83157.8,2017-09-21,Good,Houston,True
+EMP-5384,Thomas Davis,Sales,Female,51.0,70363.56,2022-02-03,Good,Los Angeles,True
+EMP-5385,Sara Moore,HR,Female,45.0,55159.03,2019-02-03,Average,Phoenix,True
+EMP-5386,Robert Davis,Product,Male,31.0,76819.49,2021-01-08,Average,Houston,True
+EMP-5387,Sara Hernandez,Engineering,Female,27.0,80527.75,2021-08-19,Below Average,San Diego,True
+EMP-5388,Richard Martin,Marketing,Male,27.0,59761.82,2016-12-29,Good,New York,True
+EMP-5389,Fatima Smith,Finance,Female,42.0,88683.42,2017-10-16,Good,Chicago,True
+EMP-5390,Joseph Smith,Legal,Male,58.0,114818.06,2019-11-24,Average,Chicago,True
+EMP-5391,Thomas Jones,HR,Male,41.0,49283.59,2020-04-17,Below Average,San Antonio,True
+EMP-5392,Lisa Moore,Sales,Male,42.0,62675.68,2021-01-13,Poor,San Antonio,True
+EMP-5393,Linda Hernandez,Sales,Male,27.0,58665.96,2017-03-07,Average,New York,True
+EMP-5394,John Hernandez,HR,Male,53.0,57358.1,2015-01-04,Good,Houston,True
+EMP-5395,Karen Taylor,Finance,Male,54.0,89718.61,2015-08-24,Excellent,Philadelphia,True
+EMP-5396,Barbara Garcia,Legal,Female,35.0,86461.43,2021-11-18,Good,Chicago,True
+EMP-5397,Joseph Hernandez,Engineering,Female,57.0,107673.21,2017-02-28,Average,Chicago,True
+EMP-5398,Barbara Anderson,Marketing,Male,36.0,68702.24,2018-01-04,Average,Chicago,True
+EMP-5399,Richard Williams,Marketing,Male,45.0,50380.76,2021-02-21,,Los Angeles,True
+EMP-5400,James Brown,Finance,Female,46.0,69513.43,2016-04-11,Good,Houston,True
+EMP-5401,Jennifer Moore,Legal,Male,48.0,103650.5,2022-02-15,Good,Philadelphia,True
+EMP-5402,John Brown,Engineering,Male,42.0,57059.7,2015-09-17,Good,Houston,True
+EMP-5403,Barbara Jones,Engineering,Male,31.0,103626.53,2016-12-04,Average,San Antonio,True
+EMP-5404,Fatima Williams,Engineering,Male,29.0,102544.29,2022-02-25,Average,Philadelphia,True
+EMP-5405,Fatima Anderson,HR,Male,45.0,60520.0,2019-04-04,Average,Phoenix,False
+EMP-5406,William Thomas,Operations,Male,61.0,53597.6,2020-08-26,Average,Phoenix,True
+EMP-5407,Mary Moore,Product,Female,30.0,86429.06,2019-08-18,Below Average,Phoenix,False
+EMP-5408,Michael Taylor,Sales,Female,50.0,63908.61,2015-02-26,Poor,San Diego,False
+EMP-5409,Robert Brown,HR,Female,22.0,58518.68,2022-10-13,Average,Philadelphia,True
+EMP-5410,John Moore,Product,Female,42.0,99647.29,2021-01-07,Good,San Diego,True
+EMP-5411,Jessica Garcia,Legal,Male,35.0,68874.84,2016-03-17,Excellent,Chicago,True
+EMP-5412,Linda Brown,Product,Male,35.0,93744.02,2020-09-06,Excellent,San Diego,True
+EMP-5413,Patricia Thomas,Sales,Female,44.0,65894.9,2023-01-04,,Philadelphia,True
+EMP-5414,Jessica Miller,Operations,Male,47.0,59990.93,2018-09-28,Below Average,Houston,True
+EMP-5415,Patricia Smith,Legal,Male,45.0,78286.35,2016-02-13,Good,Phoenix,True
+EMP-5416,Sarah Brown,Sales,Female,55.0,64394.15,2020-12-15,Good,New York,True
+EMP-5417,Charles Davis,Marketing,Female,56.0,81903.78,2015-12-07,Good,Philadelphia,True
+EMP-5418,Joseph Hernandez,Product,Male,34.0,103346.32,2020-10-09,Good,San Diego,True
+EMP-5419,Thomas Williams,Marketing,Female,39.0,75413.95,2018-05-06,Poor,San Diego,True
+EMP-5420,Patricia Miller,Sales,,56.0,63509.08,2019-09-07,Below Average,San Diego,True
+EMP-5421,Fatima Lee,Engineering,Male,60.0,114692.06,2016-01-15,Average,New York,False
+EMP-5422,Karen Anderson,Product,Male,23.0,75987.9,2021-08-23,Good,San Diego,True
+EMP-5423,Fatima Taylor,Finance,Female,24.0,71780.77,2022-07-19,Average,New York,True
+EMP-5424,William Brown,Marketing,Female,26.0,60969.87,2018-07-09,Average,San Antonio,False
+EMP-5425,James Wilson,HR,Female,39.0,49865.32,2020-08-21,Average,New York,True
+EMP-5426,John Davis,HR,Male,33.0,49216.45,2022-08-17,Good,Phoenix,True
+EMP-5427,Jessica Thomas,Engineering,Female,61.0,57456.54,2023-02-05,Excellent,Philadelphia,True
+EMP-5428,Joseph Brown,Operations,Female,45.0,54763.33,2015-04-06,Average,Los Angeles,True
+EMP-5429,Jessica Davis,Engineering,Female,51.0,89075.29,2018-11-14,Average,San Diego,True
+EMP-5430,Barbara Miller,HR,Female,60.0,54189.63,2022-02-08,Average,San Diego,True
+EMP-5431,Richard Williams,Operations,Male,53.0,63180.7,2020-10-28,Poor,Phoenix,True
+EMP-5432,Michael Thomas,Sales,Male,32.0,47981.79,2022-03-24,Below Average,New York,True
+EMP-5433,Linda Wilson,Legal,Female,47.0,99424.98,2020-01-09,Good,Philadelphia,True
+EMP-5434,John Miller,Product,Female,54.0,61217.42,2018-07-13,Average,Philadelphia,True
+EMP-5435,Thomas Taylor,Operations,Male,26.0,55575.44,2023-01-14,Average,Los Angeles,True
+EMP-5436,William Wilson,HR,Male,24.0,42820.84,2023-02-26,Good,Chicago,True
+EMP-5437,Karen Davis,Product,Male,36.0,83904.43,2018-04-20,Excellent,Los Angeles,True
+EMP-5438,Michael Martin,Sales,Male,40.0,57385.7,2018-03-06,Good,Houston,True
+EMP-5439,David Jones,Product,Male,53.0,89752.54,2015-10-02,Below Average,San Antonio,True
+EMP-5440,Karen Moore,Finance,Male,48.0,82035.89,2019-06-29,Average,Los Angeles,True
+EMP-5441,Sarah Smith,Finance,Female,42.0,86317.24,2015-03-18,Good,Houston,True
+EMP-5442,John Brown,Legal,Female,29.0,90368.86,2022-09-15,Excellent,Phoenix,True
+EMP-5443,Ali Wilson,Engineering,Female,26.0,70467.82,2020-11-26,Good,San Diego,True
+EMP-5444,Michael Smith,Sales,Male,46.0,74946.65,2017-06-09,Below Average,Houston,True
+EMP-5445,Robert Brown,Legal,Male,35.0,80163.58,2016-06-03,Below Average,Phoenix,True
+EMP-5446,Ahmed Lee,Engineering,Female,33.0,89580.21,2021-11-23,Good,San Diego,True
+EMP-5447,Lisa Martin,Product,Male,59.0,83757.29,2021-05-22,Below Average,Phoenix,True
+EMP-5448,Patricia Garcia,HR,Male,57.0,49770.41,2019-03-12,,Chicago,True
+EMP-5449,Jennifer Davis,HR,Male,47.0,62924.61,2015-09-19,Average,New York,True
+EMP-5450,David Smith,Product,Female,52.0,84506.95,2015-06-21,Excellent,San Diego,True
+EMP-5451,John Taylor,Engineering,Female,24.0,85172.24,2015-05-07,Good,San Diego,True
+EMP-5452,Barbara Jones,Engineering,Female,48.0,108178.12,2021-01-22,Good,San Antonio,True
+EMP-5453,Ahmed Davis,Finance,Male,61.0,81513.41,2023-02-11,Excellent,Los Angeles,True
+EMP-5454,Ali Wilson,Operations,Male,36.0,66662.49,2019-05-01,Good,Chicago,True
+EMP-5455,James Garcia,Legal,Male,41.0,87802.29,2015-02-01,Excellent,Chicago,False
+EMP-5456,Ali Brown,Marketing,Female,43.0,50649.54,2015-09-13,Below Average,Chicago,True
+EMP-5457,Ali Miller,Product,Male,34.0,,2021-02-07,Average,San Diego,True
+EMP-5458,Jessica Thomas,Operations,Male,30.0,61803.88,2021-10-27,Good,Philadelphia,True
+EMP-5459,Ahmed Anderson,Finance,Male,59.0,75776.01,2019-11-21,Good,San Diego,True
+EMP-5460,Linda Moore,Engineering,Male,59.0,73682.72,2016-10-16,Good,San Diego,True
+EMP-5461,James Brown,Legal,Male,47.0,122289.42,2015-02-06,Good,Los Angeles,True
+EMP-5462,Linda Lee,Marketing,Female,51.0,55934.44,2022-04-03,Good,New York,True
+EMP-5463,Lisa Williams,Operations,Female,31.0,65567.19,2019-03-01,Excellent,San Diego,True
+EMP-5464,Susan Johnson,Product,Male,35.0,87921.88,2018-06-30,Excellent,Philadelphia,True
+EMP-5465,Lisa Wilson,Engineering,Female,51.0,103607.8,2023-03-11,Below Average,Philadelphia,True
+EMP-5466,Patricia Thomas,HR,Male,38.0,66211.69,2022-04-24,Average,Philadelphia,True
+EMP-5467,Sara Anderson,Product,Female,31.0,71501.35,2020-07-28,Below Average,Philadelphia,True
+EMP-5468,David Wilson,Sales,Female,46.0,77947.27,2019-09-16,Excellent,New York,True
+EMP-5469,James Moore,Legal,Non-binary,50.0,103440.43,2015-02-19,Good,Phoenix,False
+EMP-5470,Richard Miller,Legal,Female,46.0,102135.67,2015-03-14,Average,Phoenix,True
+EMP-5471,Patricia Davis,Operations,Female,38.0,55996.47,2019-07-17,Good,Chicago,True
+EMP-5472,Lisa Williams,Product,Male,25.0,,2018-06-26,Excellent,Houston,True
+EMP-5473,Linda Jones,Operations,Female,42.0,60390.17,2023-02-24,Good,Philadelphia,True
+EMP-5474,Robert Thomas,Engineering,Female,50.0,94539.04,2017-05-31,Good,Los Angeles,True
+EMP-5475,Sarah Johnson,Legal,Male,37.0,67849.74,2017-08-29,Average,San Diego,True
+EMP-5476,Thomas Johnson,Legal,Female,31.0,113099.72,2015-11-23,Good,Chicago,True
+EMP-5477,Richard Miller,HR,Male,56.0,58614.44,2018-08-20,Good,San Antonio,True
+EMP-5478,Karen Johnson,Engineering,Male,26.0,91627.54,2018-08-10,Average,Philadelphia,True
+EMP-5479,Mary Davis,Sales,Male,39.0,88977.45,2016-09-13,Good,Houston,True
+EMP-5480,Charles Johnson,Finance,Male,41.0,61723.31,2016-05-01,Average,Chicago,True
+EMP-5481,Karen Taylor,Sales,Male,36.0,65144.79,2015-03-25,Below Average,New York,True
+EMP-5482,Thomas Lee,Product,Female,41.0,83476.26,2020-08-11,Average,New York,True
+EMP-5483,Karen Taylor,Marketing,Female,30.0,47256.47,2023-01-07,Average,San Antonio,True
+EMP-5484,Mary Smith,Sales,Female,39.0,56025.12,2022-04-04,Good,San Antonio,True
+EMP-5485,Fatima Williams,Engineering,Male,31.0,100481.7,2022-10-20,Below Average,Houston,True
+EMP-5486,Robert Martin,Operations,Female,58.0,62553.41,2021-02-08,Below Average,Philadelphia,True
+EMP-5487,Linda Anderson,Legal,Male,33.0,116606.64,2017-12-26,Average,San Antonio,True
+EMP-5488,Jessica Garcia,Sales,Male,36.0,44133.54,2017-04-05,Good,Los Angeles,True
+EMP-5489,Mary Davis,HR,Male,23.0,55844.49,2017-02-12,Good,Houston,True
+EMP-5490,David Anderson,Product,Female,61.0,68840.72,2017-12-17,Good,Philadelphia,True
+EMP-5491,Susan Miller,Finance,Female,47.0,92379.44,2021-03-17,Average,San Diego,True
+EMP-5492,Karen Brown,Marketing,Female,29.0,58130.95,2019-10-07,Below Average,San Diego,True
+EMP-5493,Susan Smith,Product,Male,29.0,82123.59,2016-11-30,Average,New York,True
+EMP-5494,Ali Wilson,Legal,Male,60.0,69951.14,2020-05-07,Good,Philadelphia,True
+EMP-5495,Susan Anderson,Sales,Non-binary,43.0,86290.99,2020-10-27,Average,Houston,True
+EMP-5496,Lisa Davis,HR,Male,53.0,54584.68,2017-01-11,,San Diego,True
+EMP-5497,Linda Jones,Finance,Male,61.0,85581.53,2017-04-08,Good,Houston,True
+EMP-5498,Fatima Anderson,Operations,Male,29.0,53275.41,2022-09-02,Good,Houston,True
+EMP-5499,Karen Davis,HR,Male,57.0,51462.59,2021-06-13,Average,Phoenix,False
+EMP-5500,Karen Martin,Marketing,Male,43.0,69618.47,2020-09-22,Good,Chicago,True
+EMP-5501,Barbara Jones,Sales,Female,23.0,45368.11,2021-11-21,Average,New York,True
+EMP-5502,Jennifer Davis,Marketing,Female,31.0,,2018-07-31,Good,Houston,True
+EMP-5503,Sara Thomas,Finance,Female,29.0,75675.72,2021-04-27,Poor,San Diego,False
+EMP-5504,Jennifer Smith,Finance,Female,60.0,72231.21,2021-10-23,Average,San Diego,True
+EMP-5505,Jessica Brown,Finance,Female,52.0,99878.64,2019-12-06,Good,New York,True
+EMP-5506,Jessica Williams,Engineering,Male,57.0,102265.92,2020-05-16,Average,Philadelphia,True
+EMP-5507,John Garcia,Finance,Male,41.0,83903.8,2018-09-07,Average,Philadelphia,True
+EMP-5508,Michael Smith,Legal,Male,55.0,101167.13,2020-11-28,Good,New York,True
+EMP-5509,Sara Thomas,Finance,Male,53.0,83947.98,2015-01-13,Excellent,Phoenix,True
+EMP-5510,Barbara Jones,Sales,Female,58.0,73854.23,2023-03-17,Good,New York,False
+EMP-5511,Fatima Hernandez,Legal,Male,33.0,96425.35,2020-05-15,Good,Houston,True
+EMP-5512,William Smith,HR,Female,37.0,51363.73,2017-03-20,Average,Phoenix,False
+EMP-5513,Ahmed Johnson,Legal,Non-binary,31.0,81999.8,2020-02-16,Average,Chicago,True
+EMP-5514,Lisa Hernandez,Engineering,Male,59.0,104868.27,2019-06-16,Below Average,Chicago,True
+EMP-5515,Michael Williams,Engineering,Female,47.0,93461.88,2016-04-04,Good,San Antonio,True
+EMP-5516,Jessica Taylor,HR,Female,44.0,61459.95,2015-06-30,Good,Philadelphia,True
+EMP-5517,Thomas Taylor,Engineering,Male,60.0,96467.46,2022-10-05,Good,Phoenix,False
+EMP-5518,Susan Thomas,Marketing,Male,47.0,68336.27,2020-12-25,Average,Chicago,True
+EMP-5519,David Garcia,Product,Male,55.0,84869.41,2015-09-04,Average,Los Angeles,True
+EMP-5520,Linda Wilson,Legal,Female,60.0,87919.88,2015-06-28,Good,San Antonio,True
+EMP-5521,Susan Lee,Sales,Female,26.0,75244.63,2022-12-30,Good,San Antonio,True
+EMP-5522,Jessica Anderson,Engineering,Female,23.0,75437.08,2020-07-20,Poor,Houston,True
+EMP-5523,Sarah Brown,Operations,Female,24.0,68772.43,2023-01-09,Poor,Houston,True
+EMP-5524,Ali Taylor,Operations,Female,49.0,60827.53,2022-12-13,Excellent,San Antonio,True
+EMP-5525,Charles Smith,Marketing,Male,29.0,66207.36,2017-08-15,Average,Phoenix,True
+EMP-5526,Mary Anderson,Finance,Non-binary,23.0,63789.38,2022-09-09,Good,Houston,True
+EMP-5527,David Brown,Operations,Male,59.0,51842.56,2019-07-07,Good,Chicago,True
+EMP-5528,Sara Moore,Engineering,Male,53.0,89952.34,2018-05-16,Average,Chicago,True
+EMP-5529,Sarah Miller,Engineering,Male,45.0,99547.28,2015-06-19,Good,San Antonio,True
+EMP-5530,Patricia Martin,Engineering,Male,22.0,110931.46,2020-10-18,Good,San Antonio,True
+EMP-5531,Susan Martin,Legal,Female,27.0,113598.99,2021-06-11,Below Average,Philadelphia,True
+EMP-5532,Thomas Lee,Sales,Female,40.0,74626.78,2016-05-15,Average,Chicago,True
+EMP-5533,Robert Hernandez,Sales,Male,35.0,88549.88,2017-11-03,Good,Chicago,True
+EMP-5534,Patricia Martin,Engineering,Female,24.0,116655.59,2017-07-22,Average,New York,True
+EMP-5535,Jennifer Martin,Operations,Female,60.0,61177.37,2016-10-10,Below Average,San Antonio,True
+EMP-5536,Fatima Miller,Sales,Female,44.0,68638.24,2016-10-08,Average,San Antonio,True
+EMP-5537,Sara Smith,Finance,Male,40.0,84478.47,2018-12-14,Good,Los Angeles,True
+EMP-5538,Charles Williams,Sales,Female,61.0,72236.83,2017-06-03,Good,Phoenix,True
+EMP-5539,Linda Lee,Sales,Male,23.0,82889.7,2018-10-23,Average,Phoenix,True
+EMP-5540,Robert Jones,Engineering,Female,35.0,124062.7,2019-04-30,Good,New York,True
+EMP-5541,Sara Miller,Sales,Male,45.0,70069.62,2019-03-27,Below Average,San Diego,True
+EMP-5542,Sarah Moore,Product,Male,24.0,87803.64,2020-12-26,Good,Philadelphia,True
+EMP-5543,Lisa Johnson,Product,Male,38.0,94342.99,2018-04-15,Average,Los Angeles,True
+EMP-5544,Lisa Garcia,Product,Male,47.0,81467.72,2022-01-30,Good,Chicago,True
+EMP-5545,Jennifer Brown,Legal,Female,48.0,79772.18,2018-06-21,Below Average,New York,True
+EMP-5546,Jessica Miller,Legal,Male,47.0,86799.22,2019-01-20,Below Average,Los Angeles,True
+EMP-5547,Charles Jones,Operations,Male,46.0,47713.14,2017-10-10,Excellent,Houston,True
+EMP-5548,Fatima Anderson,Finance,Female,55.0,94420.24,2020-05-23,Poor,Phoenix,True
+EMP-5549,William Moore,Operations,Female,34.0,56620.4,2020-11-10,Good,San Diego,True
+EMP-5550,Lisa Brown,Product,Female,39.0,69959.09,2018-07-20,Below Average,Houston,True
+EMP-5551,John Smith,Finance,Female,39.0,62698.71,2018-03-09,Good,New York,True
+EMP-5552,John Johnson,Finance,Male,46.0,83044.54,2015-03-27,Excellent,San Diego,True
+EMP-5553,Ali Taylor,Operations,Male,37.0,52856.0,2020-01-01,Poor,Houston,False
+EMP-5554,William Moore,Legal,Female,32.0,85017.99,2020-07-25,Good,New York,False
+EMP-5555,Charles Anderson,Finance,Female,31.0,73784.63,2019-06-23,Good,San Antonio,True
+EMP-5556,Mary Williams,Engineering,Male,45.0,98588.35,2019-03-22,Average,Phoenix,False
+EMP-5557,Patricia Hernandez,Finance,Female,34.0,86745.93,2022-10-11,Below Average,New York,True
+EMP-5558,Ali Davis,Sales,Male,31.0,53076.19,2018-09-26,Good,San Antonio,True
+EMP-5559,Lisa Davis,Marketing,Female,56.0,66701.2,2022-04-13,Good,Houston,False
+EMP-5560,Robert Taylor,Engineering,Male,51.0,81382.98,2016-12-04,Good,Phoenix,True
+EMP-5561,Linda Davis,Finance,Female,39.0,85128.09,2015-09-27,,Los Angeles,True
+EMP-5562,Lisa Moore,Product,Female,32.0,99864.95,2019-04-26,Below Average,Los Angeles,True
+EMP-5563,Robert Johnson,Finance,Female,27.0,,2018-02-15,Average,New York,False
+EMP-5564,Linda Taylor,Legal,Male,55.0,97538.55,2021-08-10,Excellent,San Antonio,True
+EMP-5565,Robert Miller,Marketing,Male,34.0,67663.44,2018-12-07,Good,San Antonio,True
+EMP-5566,Richard Williams,Sales,Male,56.0,65397.51,2015-06-22,Average,New York,False
+EMP-5567,Ahmed Garcia,Product,Male,45.0,104818.59,2019-05-11,Average,Los Angeles,True
+EMP-5568,Jessica Jones,Operations,Male,,57265.89,2021-09-08,Excellent,Chicago,True
+EMP-5569,Joseph Taylor,Operations,Female,46.0,58748.94,2019-08-19,Average,Los Angeles,True
+EMP-5570,Fatima Johnson,Sales,Male,60.0,72624.04,2018-07-20,Good,Phoenix,True
+EMP-5571,Barbara Garcia,Operations,Male,60.0,49903.51,2018-07-30,Good,Phoenix,True
+EMP-5572,Sarah Lee,Sales,Female,50.0,87730.43,2019-11-04,Good,San Diego,True
+EMP-5573,Charles Williams,Marketing,,57.0,51252.63,2018-04-10,Good,San Diego,False
+EMP-5574,John Martin,Marketing,Male,43.0,69486.22,2018-05-26,Average,Philadelphia,False
+EMP-5575,Jennifer Anderson,Marketing,Female,51.0,57635.64,2021-07-15,Good,San Antonio,True
+EMP-5576,Linda Thomas,Engineering,Male,47.0,87660.86,2020-01-30,Below Average,Houston,True
+EMP-5577,Mary Thomas,HR,Male,59.0,63307.9,2018-01-25,Excellent,San Antonio,False
+EMP-5578,Jennifer Taylor,Legal,Female,40.0,,2017-07-30,Below Average,Los Angeles,True
+EMP-5579,William Brown,Finance,Female,51.0,64330.82,2022-05-30,Average,Houston,True
+EMP-5580,Charles Hernandez,Sales,Female,55.0,81396.65,2019-02-19,Below Average,Philadelphia,True
+EMP-5581,Lisa Martin,Operations,Male,33.0,68317.42,2016-05-11,Average,Houston,True
+EMP-5582,John Miller,Product,Female,50.0,85159.93,2015-03-19,Average,San Antonio,True
+EMP-5583,Patricia Taylor,Sales,Female,49.0,64029.9,2016-04-26,Good,San Diego,True
+EMP-5584,Susan Hernandez,Product,Male,57.0,117410.21,2017-10-15,Good,Chicago,True
+EMP-5585,Linda Smith,Product,Female,58.0,97810.96,2017-06-29,Good,Houston,True
+EMP-5586,David Johnson,Sales,Male,48.0,80545.63,2015-08-25,Excellent,Los Angeles,True
+EMP-5587,Jennifer Smith,Engineering,Female,33.0,89216.35,2021-07-30,Good,Chicago,True
+EMP-5588,Richard Hernandez,Operations,Male,26.0,72568.85,2019-06-17,Good,Houston,True
+EMP-5589,Jessica Wilson,Product,Male,56.0,90705.02,2019-08-02,Good,Houston,False
+EMP-5590,Robert Johnson,Sales,Male,56.0,87956.71,2020-06-21,Below Average,New York,True
+EMP-5591,Lisa Jones,Sales,Female,39.0,79982.01,2019-11-10,Good,Houston,False
+EMP-5592,David Lee,Marketing,Male,34.0,48205.66,2019-03-24,Good,San Diego,True
+EMP-5593,Karen Taylor,Engineering,Male,56.0,78665.09,2020-02-28,Good,Chicago,True
+EMP-5594,Susan Brown,Operations,Male,28.0,50140.17,2018-02-14,Poor,Phoenix,True
+EMP-5595,Mary Thomas,Sales,Male,50.0,68529.06,2019-03-10,Below Average,New York,True
+EMP-5596,Sarah Brown,Product,Female,23.0,82195.23,2016-06-02,Average,Houston,True
+EMP-5597,James Lee,HR,Male,28.0,58747.31,2020-08-31,Average,Phoenix,False
+EMP-5598,James Lee,Marketing,Male,45.0,52436.45,2020-06-27,Below Average,Phoenix,True
+EMP-5599,Jennifer Garcia,Operations,Non-binary,56.0,71037.9,2020-05-10,Good,Phoenix,True
+EMP-5600,Barbara Davis,Product,Female,40.0,87401.97,2017-08-25,Poor,San Antonio,True
+EMP-5601,Jessica Wilson,Marketing,Female,29.0,70235.6,2016-09-24,Good,Phoenix,True
+EMP-5602,Patricia Jones,Product,Male,38.0,79645.7,2022-11-20,Good,Houston,True
+EMP-5603,David Wilson,Operations,Male,50.0,60885.27,2015-01-03,Good,San Diego,True
+EMP-5604,Fatima Smith,Legal,Female,26.0,96468.98,2021-11-17,Below Average,Houston,True
+EMP-5605,Linda Brown,Product,Female,28.0,82387.3,2019-07-27,Average,San Antonio,True
+EMP-5606,Lisa Moore,Finance,Male,53.0,89703.84,2016-05-31,Good,Chicago,True
+EMP-5607,Mary Davis,Finance,Male,46.0,61338.49,2017-01-01,Good,San Antonio,True
+EMP-5608,Thomas Taylor,Marketing,Female,55.0,72352.09,2021-09-26,Excellent,New York,True
+EMP-5609,Michael Moore,HR,Female,41.0,54433.32,2020-09-11,Good,Philadelphia,True
+EMP-5610,Sara Smith,Finance,Female,49.0,78646.41,2016-04-03,Excellent,San Antonio,True
+EMP-5611,Robert Smith,Sales,Female,52.0,59752.31,2021-10-25,Good,San Antonio,True
+EMP-5612,Jessica Hernandez,HR,Female,49.0,43025.48,2017-04-06,Good,Chicago,True
+EMP-5613,Lisa Anderson,HR,Female,54.0,57504.54,2022-03-22,Average,Phoenix,True
+EMP-5614,Mary Williams,Legal,Female,55.0,87553.97,2021-01-10,Good,Houston,True
+EMP-5615,Joseph Williams,Sales,Female,53.0,64980.83,2020-12-22,Poor,Chicago,True
+EMP-5616,Ali Taylor,Product,Male,29.0,64703.48,2021-05-30,Average,New York,False
+EMP-5617,Ali Johnson,Marketing,Male,42.0,72966.29,2018-05-16,Good,Houston,True
+EMP-5618,Robert Lee,Operations,Male,49.0,42343.98,2022-06-15,Average,Chicago,True
+EMP-5619,Ahmed Moore,HR,Female,59.0,61393.89,2018-06-16,Poor,San Diego,False
+EMP-5620,Patricia Brown,Sales,Male,61.0,70960.34,2019-09-29,Good,Philadelphia,True
+EMP-5621,David Johnson,Legal,Female,34.0,93053.25,2021-06-15,Excellent,Los Angeles,True
+EMP-5622,Ali Lee,Product,Female,36.0,102300.4,2015-08-02,Good,Philadelphia,True
+EMP-5623,William Lee,Marketing,Male,26.0,53104.89,2015-02-20,Average,Philadelphia,True
+EMP-5624,Jessica Moore,Legal,Male,,94381.9,2015-01-26,Good,Philadelphia,False
+EMP-5625,Lisa Jones,Engineering,Female,24.0,113856.32,2022-07-06,Average,New York,True
+EMP-5626,Joseph Martin,Sales,Male,51.0,74702.14,2018-08-01,Average,Houston,True
+EMP-5627,Robert Hernandez,Product,Male,43.0,99340.06,2021-05-14,Average,Chicago,True
+EMP-5628,Richard Johnson,Product,Male,33.0,77388.34,2023-03-15,Below Average,Philadelphia,False
+EMP-5629,William Brown,Product,Male,35.0,87298.09,2021-09-20,Good,New York,True
+EMP-5630,Fatima Smith,Sales,Female,40.0,73319.65,2017-04-08,,Philadelphia,False
+EMP-5631,Karen Miller,Operations,Female,56.0,48884.99,2022-10-09,Good,Los Angeles,True
+EMP-5632,Ahmed Moore,Product,Male,29.0,74190.55,2022-10-16,Good,Philadelphia,True
+EMP-5633,John Miller,Engineering,Female,28.0,112086.74,2019-11-29,Good,Phoenix,True
+EMP-5634,Ahmed Moore,Legal,Female,57.0,110741.93,2019-09-26,Good,Chicago,False
+EMP-5635,Sarah Martin,Operations,Male,54.0,46778.56,2017-04-18,Good,Phoenix,True
+EMP-5636,Fatima Wilson,Product,Male,29.0,77718.27,2021-09-23,Poor,Chicago,True
+EMP-5637,Joseph Johnson,HR,Male,22.0,47411.83,2017-09-11,,San Antonio,False
+EMP-5638,Lisa Garcia,Operations,Male,25.0,42178.94,2018-09-20,Good,San Antonio,True
+EMP-5639,Lisa Jones,Legal,Male,59.0,78260.92,2019-10-04,Good,Chicago,True
+EMP-5640,Lisa Lee,HR,Male,27.0,48455.2,2018-11-06,Good,Houston,False
+EMP-5641,Fatima Brown,Operations,Female,47.0,54403.05,2016-01-11,Average,Philadelphia,True
+EMP-5642,Richard Taylor,Marketing,Male,51.0,50952.82,2020-12-10,Poor,Phoenix,True
+EMP-5643,Ahmed Johnson,Engineering,Male,53.0,114245.48,2015-10-30,Average,New York,True
+EMP-5644,David Brown,Marketing,Female,58.0,54405.21,2022-08-28,Good,New York,True
+EMP-5645,Linda Lee,Product,Female,61.0,65668.47,2016-03-24,Below Average,Los Angeles,True
+EMP-5646,James Smith,HR,Male,51.0,47999.13,2022-01-20,Good,San Diego,False
+EMP-5647,Sarah Lee,Product,Male,34.0,71788.35,2019-10-20,Good,New York,True
+EMP-5648,Thomas Lee,Product,Male,31.0,85439.42,2016-09-30,Good,Houston,True
+EMP-5649,Patricia Miller,Product,Female,56.0,84603.29,2021-09-18,Below Average,Chicago,True
+EMP-5650,Karen Lee,Finance,Male,31.0,79503.33,2019-03-28,Good,Phoenix,True
+EMP-5651,Ahmed Wilson,Sales,Male,43.0,64538.45,2023-02-19,Good,Los Angeles,True
+EMP-5652,Mary Garcia,Finance,Female,43.0,64966.15,2018-01-13,Average,New York,True
+EMP-5653,John Garcia,Legal,Male,37.0,86632.05,2018-01-05,Average,Phoenix,True
+EMP-5654,Karen Anderson,Operations,Female,53.0,66627.33,2016-03-18,Average,Houston,False
+EMP-5655,Lisa Brown,Engineering,Female,56.0,104414.24,2023-01-06,Good,San Diego,True
+EMP-5656,Charles Jones,Engineering,Female,50.0,106541.77,2016-02-24,Good,Houston,True
+EMP-5657,Barbara Thomas,Engineering,Male,59.0,68151.58,2018-10-20,Poor,Phoenix,True
+EMP-5658,Joseph Anderson,Marketing,Female,26.0,65504.22,2023-02-04,Average,San Diego,True
+EMP-5659,Sarah Johnson,HR,Male,43.0,61125.34,2021-02-16,Excellent,San Antonio,True
+EMP-5660,Karen Davis,Sales,Male,34.0,73919.51,2015-12-28,Good,New York,True
+EMP-5661,Lisa Johnson,Legal,Female,22.0,92397.67,2017-02-04,Good,Los Angeles,True
+EMP-5662,Mary Miller,Legal,Male,61.0,96484.3,2022-10-14,Good,San Antonio,True
+EMP-5663,James Garcia,Sales,Male,61.0,68502.4,2018-02-24,Average,New York,True
+EMP-5664,Ali Martin,Sales,Female,27.0,55346.33,2016-10-25,Average,Los Angeles,True
+EMP-5665,Jessica Davis,Product,Female,37.0,81336.41,2019-08-01,Poor,New York,False
+EMP-5666,Charles Williams,Operations,Male,36.0,76612.25,2022-09-24,Good,Chicago,True
+EMP-5667,Lisa Davis,Engineering,Male,54.0,66919.03,2019-06-29,Good,New York,True
+EMP-5668,John Wilson,Sales,Female,52.0,80548.97,2021-12-05,Excellent,Chicago,True
+EMP-5669,Linda Moore,Legal,Female,35.0,80546.36,2020-07-26,Average,San Diego,True
+EMP-5670,Joseph Miller,Finance,Male,35.0,,2021-05-01,Average,Los Angeles,True
+EMP-5671,Patricia Anderson,Marketing,Female,59.0,57070.17,2016-09-22,Good,San Antonio,True
+EMP-5672,James Miller,HR,Female,59.0,52823.96,2021-02-20,Good,Philadelphia,True
+EMP-5673,Lisa Johnson,Operations,Male,37.0,61278.42,2019-08-02,Below Average,Los Angeles,True
+EMP-5674,Thomas Wilson,Marketing,Male,58.0,69514.63,2021-11-11,Good,Los Angeles,True
+EMP-5675,Mary Hernandez,Sales,Female,24.0,63065.95,2016-04-21,Excellent,San Antonio,True
+EMP-5676,James Johnson,Legal,Male,25.0,82244.02,2017-03-26,Good,Philadelphia,True
+EMP-5677,Michael Johnson,HR,Male,56.0,,2020-10-16,Good,Houston,True
+EMP-5678,Thomas Smith,HR,Male,52.0,60894.19,2020-10-24,Good,Los Angeles,True
+EMP-5679,James Garcia,Product,Female,34.0,83616.9,2021-09-15,Average,Houston,True
+EMP-5680,Sara Martin,Product,Female,24.0,87178.76,2021-10-12,Average,San Diego,True
+EMP-5681,Richard Brown,Sales,Female,46.0,66210.7,2020-10-31,Good,San Antonio,True
+EMP-5682,David Anderson,Engineering,Female,31.0,97394.56,2020-07-17,Good,Phoenix,True
+EMP-5683,Ahmed Anderson,Marketing,Female,52.0,63961.51,2017-08-28,Good,Los Angeles,True
+EMP-5684,Thomas Williams,Product,Male,41.0,75802.41,2018-03-30,Below Average,Chicago,True
+EMP-5685,James Thomas,Operations,Non-binary,40.0,56631.84,2021-07-02,Average,Philadelphia,True
+EMP-5686,Patricia Jones,Marketing,Male,57.0,79115.18,2022-06-26,Good,Phoenix,True
+EMP-5687,Michael Anderson,Product,Male,38.0,69528.79,2015-03-18,Average,Philadelphia,True
+EMP-5688,John Davis,Product,Male,28.0,60482.35,2020-03-05,Below Average,Los Angeles,False
+EMP-5689,Sarah Jones,Operations,Female,27.0,43573.73,2020-03-31,Average,New York,False
+EMP-5690,Robert Hernandez,Engineering,Male,51.0,111808.38,2019-12-09,Good,Chicago,True
+EMP-5691,Lisa Brown,Finance,Male,29.0,91818.46,2015-07-29,Good,Philadelphia,True
+EMP-5692,Ahmed Wilson,Marketing,Male,49.0,65286.48,2017-05-02,Good,San Diego,True
+EMP-5693,Ali Wilson,Sales,Male,55.0,65022.07,2019-02-09,Good,San Diego,True
+EMP-5694,Karen Wilson,HR,Male,45.0,51421.16,2015-07-06,Average,Los Angeles,True
+EMP-5695,Susan Garcia,HR,Male,22.0,57299.97,2019-04-17,Excellent,Houston,True
+EMP-5696,Mary Wilson,Product,Female,59.0,101802.47,2021-04-12,Good,Chicago,False
+EMP-5697,Joseph Taylor,Sales,Female,37.0,79486.59,2016-12-15,Below Average,Chicago,True
+EMP-5698,Barbara Brown,Marketing,Female,60.0,62820.3,2019-12-20,Poor,San Antonio,False
+EMP-5699,Robert Williams,Marketing,Male,51.0,75288.83,2021-07-18,Below Average,New York,True
+EMP-5700,John Thomas,HR,Male,29.0,41060.2,2022-01-21,Below Average,San Diego,False
+EMP-5701,Linda Anderson,Sales,Male,28.0,69317.92,2017-09-09,Average,New York,True
+EMP-5702,Jessica Jones,Legal,Female,25.0,68176.25,2021-03-14,Average,New York,True
+EMP-5703,Karen Hernandez,Operations,Male,29.0,57614.05,2018-09-23,Good,Philadelphia,True
+EMP-5704,Jessica Miller,Operations,Male,24.0,59622.47,2022-06-30,Below Average,Chicago,False
+EMP-5705,Lisa Miller,Marketing,,59.0,60576.45,2020-07-21,Average,New York,True
+EMP-5706,Barbara Moore,Finance,Non-binary,52.0,86091.17,2022-10-04,Average,Los Angeles,True
+EMP-5707,Linda Williams,Operations,Female,51.0,66918.46,2021-12-04,Good,San Antonio,True
+EMP-5708,William Jones,Engineering,Female,47.0,80040.46,2020-09-19,Excellent,Phoenix,True
+EMP-5709,David Miller,HR,Male,26.0,64035.36,2018-03-31,Good,Los Angeles,True
+EMP-5710,Ahmed Taylor,Operations,Male,50.0,66695.8,2017-04-18,Good,Phoenix,True
+EMP-5711,Robert Anderson,Marketing,Female,43.0,62358.86,2016-12-05,Good,Philadelphia,True
+EMP-5712,Lisa Miller,Product,Male,34.0,121707.53,2016-05-03,Poor,Philadelphia,True
+EMP-5713,Barbara Williams,Marketing,Female,49.0,56324.84,2016-10-04,Good,San Diego,True
+EMP-5714,William Miller,Engineering,Female,57.0,112046.83,2016-03-04,Below Average,San Antonio,False
+EMP-5715,Sarah Smith,Operations,Male,51.0,62433.93,2016-03-18,Below Average,San Diego,True
+EMP-5716,Michael Taylor,Product,Female,37.0,97008.56,2017-08-21,Excellent,New York,True
+EMP-5717,Ali Miller,Legal,Male,47.0,116173.61,2015-01-09,Below Average,New York,True
+EMP-5718,Michael Wilson,Finance,Male,36.0,97996.57,2018-11-01,Excellent,New York,True
+EMP-5719,John Miller,Sales,Male,47.0,68074.6,2021-10-10,Poor,Chicago,True
+EMP-5720,Michael Lee,Marketing,Male,51.0,59598.29,2019-05-27,Good,San Antonio,True
+EMP-5721,Jennifer Moore,Engineering,Male,49.0,80263.61,2021-06-21,Poor,Chicago,True
+EMP-5722,Ali Williams,Marketing,Female,56.0,70147.27,2016-09-10,Below Average,San Diego,True
+EMP-5723,Richard Smith,Operations,Female,44.0,54328.04,2018-07-10,Good,New York,False
+EMP-5724,Joseph Jones,Marketing,Non-binary,54.0,72138.39,2016-05-13,Average,Chicago,True
+EMP-5725,James Garcia,Product,Male,32.0,94534.18,2015-10-21,Good,San Diego,False
+EMP-5726,Karen Smith,Marketing,Female,22.0,66826.62,2021-11-23,Average,New York,True
+EMP-5727,Jessica Smith,Marketing,Male,31.0,62224.93,2020-09-28,Good,San Antonio,True
+EMP-5728,Richard Moore,HR,Male,40.0,63553.88,2016-07-01,,Los Angeles,False
+EMP-5729,Lisa Martin,Product,Female,50.0,92922.33,2021-01-19,Good,New York,False
+EMP-5730,Lisa Anderson,Sales,Female,39.0,63146.18,2018-04-20,Below Average,Phoenix,False
+EMP-5731,Sara Smith,Marketing,Male,36.0,62625.51,2018-09-29,Average,Los Angeles,True
+EMP-5732,Mary Williams,Operations,Female,59.0,45452.45,2022-02-16,Average,New York,True
+EMP-5733,Ali Jones,Engineering,Female,47.0,,2016-08-17,Good,Philadelphia,True
+EMP-5734,Linda Lee,HR,Female,31.0,45281.54,2016-07-10,Average,Chicago,True
+EMP-5735,Richard Miller,Marketing,Female,51.0,71543.38,2020-10-29,Poor,Philadelphia,False
+EMP-5736,Thomas Moore,Product,Male,59.0,82308.54,2018-03-18,Good,San Antonio,True
+EMP-5737,Linda Hernandez,HR,Male,49.0,56245.09,2022-07-25,Good,Los Angeles,True
+EMP-5738,Jessica Miller,Finance,Male,51.0,83993.55,2021-06-23,Average,Phoenix,True
+EMP-5739,Fatima Anderson,Product,Male,28.0,84049.9,2018-01-21,Average,Los Angeles,True
+EMP-5740,John Thomas,Operations,Female,39.0,61834.48,2020-06-30,Average,Philadelphia,False
+EMP-5741,William Davis,Product,Female,48.0,82493.74,2016-01-23,Average,Chicago,True
+EMP-5742,Linda Jones,HR,Female,29.0,59410.56,2019-04-18,Below Average,Phoenix,True
+EMP-5743,Richard Wilson,Legal,Non-binary,60.0,89975.23,2022-03-25,Excellent,Los Angeles,True
+EMP-5744,Lisa Davis,HR,Female,46.0,52563.46,2017-11-02,Poor,Chicago,True
+EMP-5745,Karen Brown,Sales,Female,52.0,72449.26,2015-02-07,Excellent,Phoenix,True
+EMP-5746,Michael Smith,Product,Male,28.0,62721.74,2020-09-18,Excellent,San Diego,True
+EMP-5747,David Thomas,Finance,Female,34.0,77699.92,2022-07-14,Below Average,Phoenix,True
+EMP-5748,Ahmed Jones,Marketing,Male,29.0,83534.28,2016-10-03,Good,Los Angeles,True
+EMP-5749,Joseph Garcia,Finance,Female,35.0,90326.58,2020-01-09,Good,New York,True
+EMP-5750,Fatima Hernandez,Operations,Male,23.0,63168.46,2022-11-06,Excellent,Phoenix,True
+EMP-5751,Ahmed Martin,Marketing,Female,34.0,61463.7,2018-05-15,Below Average,Phoenix,True
+EMP-5752,Michael Taylor,HR,Male,39.0,74761.33,2015-03-18,Average,Chicago,True
+EMP-5753,Lisa Jones,HR,Female,29.0,53051.3,2018-03-06,Good,Philadelphia,True
+EMP-5754,Richard Moore,Marketing,Female,46.0,55578.68,2015-02-05,Excellent,New York,True
+EMP-5755,Robert Moore,Operations,Female,,68507.44,2020-09-20,Excellent,San Diego,True
+EMP-5756,Lisa Moore,HR,Male,28.0,50985.57,2020-03-30,,Los Angeles,False
+EMP-5757,Michael Smith,Finance,Female,31.0,59704.4,2016-03-13,Average,Chicago,False
+EMP-5758,Karen Martin,Finance,Female,46.0,79069.52,2018-02-23,Excellent,Philadelphia,True
+EMP-5759,John Moore,Finance,Male,38.0,84343.75,2023-01-15,Good,San Antonio,True
+EMP-5760,Michael Garcia,Legal,Female,30.0,73095.17,2018-04-30,Good,San Diego,True
+EMP-5761,Lisa Davis,HR,Female,24.0,61228.53,2016-08-22,Good,Chicago,False
+EMP-5762,Mary Wilson,Product,Female,39.0,83494.57,2019-12-28,Good,Los Angeles,True
+EMP-5763,Jennifer Hernandez,Product,Female,25.0,74951.26,2018-11-02,Excellent,Los Angeles,True
+EMP-5764,Patricia Jones,HR,Male,33.0,53123.37,2015-03-28,Good,Los Angeles,True
+EMP-5765,Ahmed Wilson,Engineering,Male,53.0,73960.15,2020-12-27,Poor,Houston,True
+EMP-5766,Sara Lee,HR,Female,47.0,45730.65,2015-03-13,Excellent,Phoenix,True
+EMP-5767,Patricia Thomas,HR,Female,49.0,70772.99,2019-04-24,Excellent,Philadelphia,False
+EMP-5768,Karen Garcia,Product,Male,52.0,65972.15,2016-11-28,Average,Los Angeles,True
+EMP-5769,William Martin,Sales,Male,26.0,66089.78,2015-06-05,Good,New York,True
+EMP-5770,Susan Williams,Engineering,Male,32.0,80007.78,2022-10-05,Good,Los Angeles,True
+EMP-5771,John Lee,Marketing,Female,52.0,62543.26,2022-05-24,Good,San Antonio,True
+EMP-5772,Sara Thomas,Product,Male,22.0,81177.03,2021-05-15,,Chicago,True
+EMP-5773,James Garcia,Engineering,Male,32.0,100828.33,2015-05-20,Excellent,San Antonio,True
+EMP-5774,Patricia Hernandez,Product,Male,61.0,96079.07,2017-03-21,Good,Phoenix,True
+EMP-5775,David Martin,HR,Male,29.0,45991.17,2023-01-04,Excellent,San Diego,False
+EMP-5776,Thomas Garcia,Finance,Male,58.0,82760.02,2018-04-06,Good,San Antonio,True
+EMP-5777,Robert Brown,Legal,Female,28.0,89905.97,2023-02-27,Below Average,New York,True
+EMP-5778,William Brown,Legal,Non-binary,51.0,81010.12,2018-09-17,Good,San Diego,True
+EMP-5779,Sarah Anderson,Engineering,Female,43.0,102318.21,2017-02-14,Excellent,Chicago,True
+EMP-5780,Robert Brown,Finance,Male,24.0,72109.92,2015-12-18,Good,Philadelphia,True
+EMP-5781,Ahmed Thomas,Marketing,Male,54.0,71524.04,2018-06-08,Excellent,Chicago,True
+EMP-5782,John Smith,Product,Male,33.0,68794.68,2018-07-30,Good,New York,True
+EMP-5783,Thomas Davis,Legal,Female,49.0,82517.76,2016-05-25,Good,Phoenix,True
+EMP-5784,Joseph Johnson,Sales,Male,37.0,83876.4,2018-01-25,Below Average,Houston,True
+EMP-5785,Ahmed Davis,Sales,Male,40.0,80046.95,2016-06-25,Good,Philadelphia,True
+EMP-5786,Thomas Williams,Product,Male,57.0,98400.18,2015-10-31,Good,Los Angeles,True
+EMP-5787,Ali Taylor,Product,Female,54.0,87491.23,2021-12-23,Average,San Diego,True
+EMP-5788,Ali Taylor,Legal,Female,42.0,79931.56,2023-01-09,Below Average,Chicago,True
+EMP-5789,Patricia Williams,Engineering,Non-binary,22.0,116363.42,2022-03-12,Average,Philadelphia,True
+EMP-5790,Karen Thomas,Marketing,Female,49.0,,2020-09-06,Good,San Diego,True
+EMP-5791,Mary Moore,Finance,Male,30.0,83631.87,2020-08-20,Average,New York,True
+EMP-5792,Charles Smith,Marketing,Female,59.0,57805.63,2018-11-03,Poor,San Antonio,True
+EMP-5793,Susan Martin,Finance,Male,53.0,78335.73,2016-12-05,Average,San Antonio,True
+EMP-5794,Sara Martin,Engineering,Female,40.0,75275.9,2016-11-22,Below Average,Phoenix,True
+EMP-5795,Karen Anderson,HR,Male,56.0,51223.53,2022-09-17,Average,San Antonio,True
+EMP-5796,Michael Lee,HR,Female,26.0,60413.29,2021-09-24,Average,San Diego,False
+EMP-5797,Ali Williams,Legal,Female,32.0,80093.74,2021-08-10,Good,San Antonio,True
+EMP-5798,Jessica Davis,Sales,Female,24.0,,2020-06-02,Average,New York,True
+EMP-5799,Lisa Anderson,Product,Female,31.0,84980.81,2019-10-10,,Phoenix,True
+EMP-5800,David Martin,Marketing,Male,52.0,64777.09,2017-12-01,Good,New York,True
+EMP-5801,Patricia Brown,Engineering,Male,56.0,108345.51,2016-03-09,Average,Phoenix,True
+EMP-5802,Linda Taylor,HR,Female,34.0,49504.63,2021-04-19,Average,Houston,False
+EMP-5803,Jennifer Smith,Marketing,Male,36.0,66542.43,2020-11-20,Good,Philadelphia,True
+EMP-5804,Jennifer Martin,Product,Male,58.0,80396.49,2017-05-07,Below Average,Phoenix,True
+EMP-5805,Ahmed Martin,Legal,Female,22.0,,2021-08-30,Excellent,Philadelphia,True
+EMP-5806,Lisa Anderson,Product,Male,43.0,87559.65,2018-12-20,Below Average,Phoenix,True
+EMP-5807,Fatima Jones,Marketing,Female,48.0,,2021-08-04,Average,New York,True
+EMP-5808,Fatima Lee,Legal,Male,25.0,77581.77,2016-11-27,Good,New York,True
+EMP-5809,Patricia Hernandez,Product,Female,50.0,60821.88,2021-07-05,Good,Los Angeles,True
+EMP-5810,David Hernandez,Sales,Female,42.0,80163.87,2023-01-12,Below Average,Chicago,False
+EMP-5811,Patricia Thomas,Legal,Male,40.0,81560.62,2019-03-22,Below Average,Houston,True
+EMP-5812,Susan Williams,Sales,Male,51.0,67788.46,2019-04-23,Excellent,Philadelphia,False
+EMP-5813,William Miller,Marketing,Female,,53062.66,2021-05-20,Excellent,Chicago,True
+EMP-5814,David Davis,Operations,Female,41.0,62034.53,2018-04-05,,Los Angeles,True
+EMP-5815,Robert Anderson,Sales,Male,59.0,67861.83,2023-01-12,Good,New York,True
+EMP-5816,Sarah Jones,Sales,Male,36.0,67891.71,2018-09-18,Average,Chicago,True
+EMP-5817,Jennifer Anderson,Operations,Female,57.0,48460.63,2019-05-22,,New York,True
+EMP-5818,Fatima Moore,Operations,Female,59.0,67080.34,2021-02-17,Excellent,New York,True
+EMP-5819,Lisa Hernandez,Engineering,Female,48.0,84178.9,2022-04-08,Excellent,Phoenix,True
+EMP-5820,Linda Hernandez,Engineering,Male,32.0,77245.87,2023-01-31,Good,Phoenix,True
+EMP-5821,Karen Martin,Finance,Female,36.0,81661.24,2017-06-10,Good,Chicago,False
+EMP-5822,Barbara Taylor,Engineering,Female,33.0,99158.45,2022-08-07,Average,San Diego,True
+EMP-5823,Joseph Smith,Engineering,Male,35.0,129796.62,2015-09-17,Average,New York,True
+EMP-5824,Robert Moore,Product,Male,33.0,91107.83,2022-03-17,Average,Philadelphia,True
+EMP-5825,Sara Miller,Product,Female,37.0,87173.2,2021-06-25,Average,Chicago,True
+EMP-5826,Sara Hernandez,Operations,Male,30.0,71402.11,2019-02-10,Good,San Diego,False
+EMP-5827,Joseph Thomas,Product,Female,53.0,91709.67,2018-12-21,Good,Chicago,True
+EMP-5828,Sara Smith,Operations,Male,45.0,73915.72,2021-08-12,Average,Chicago,True
+EMP-5829,William Miller,Product,Female,27.0,88697.86,2015-12-25,Good,San Antonio,True
+EMP-5830,Charles Jones,Engineering,Male,22.0,103062.27,2015-07-05,Average,New York,True
+EMP-5831,Karen Davis,Sales,Non-binary,39.0,54734.49,2015-08-28,Average,San Antonio,True
+EMP-5832,Ahmed Moore,Sales,Female,53.0,76917.26,2019-09-09,Average,Phoenix,True
+EMP-5833,Jennifer Jones,Sales,Female,31.0,69921.53,2023-02-06,Good,Philadelphia,False
+EMP-5834,Charles Garcia,Sales,Male,26.0,71792.5,2020-09-28,Below Average,San Diego,True
+EMP-5835,William Davis,Sales,Male,29.0,49787.19,2016-10-04,Below Average,San Diego,True
+EMP-5836,Mary Williams,Operations,Female,54.0,57479.34,2021-08-07,,New York,True
+EMP-5837,John Johnson,Product,Male,49.0,77234.07,2015-06-22,Good,Phoenix,True
+EMP-5838,David Anderson,Product,Female,33.0,99364.12,2018-07-08,Poor,Los Angeles,True
+EMP-5839,David Miller,HR,Male,32.0,55928.62,2016-12-06,Average,Houston,True
+EMP-5840,Thomas Davis,Finance,Female,52.0,92927.1,2015-05-06,Excellent,San Antonio,True
+EMP-5841,Jessica Anderson,Marketing,Male,45.0,60833.59,2018-01-28,Good,San Diego,True
+EMP-5842,Jennifer Johnson,Sales,Non-binary,53.0,68512.09,2015-05-10,,Chicago,True
+EMP-5843,Jennifer Jones,Product,Male,52.0,77660.98,2022-10-25,Good,Los Angeles,True
+EMP-5844,Richard Smith,Finance,Male,60.0,88706.52,2019-08-08,Excellent,New York,True
+EMP-5845,Robert Garcia,Engineering,Male,49.0,99781.68,2020-10-24,Good,San Diego,False
+EMP-5846,William Hernandez,HR,Female,46.0,,2019-12-01,Average,San Antonio,True
+EMP-5847,Mary Martin,Legal,Female,47.0,90149.83,2015-02-14,Good,New York,False
+EMP-5848,David Garcia,Operations,Female,33.0,62426.76,2018-12-30,Below Average,Chicago,True
+EMP-5849,Robert Taylor,Engineering,Male,45.0,86803.7,2020-09-22,Good,Philadelphia,True
+EMP-5850,John Johnson,HR,Female,30.0,50975.52,2018-09-23,Average,Philadelphia,True
+EMP-5851,Linda Taylor,Sales,Female,49.0,67031.61,2019-08-18,Below Average,Phoenix,False
+EMP-5852,David Garcia,Marketing,Female,45.0,66007.18,2022-06-22,Average,Houston,True
+EMP-5853,Jessica Lee,Marketing,Female,46.0,52599.94,2022-02-13,Excellent,Los Angeles,True
+EMP-5854,Susan Smith,Legal,Female,36.0,83793.88,2023-02-27,Average,Houston,True
+EMP-5855,John Wilson,Finance,Female,35.0,94646.92,2019-12-05,Average,New York,False
+EMP-5856,John Jones,Legal,Female,29.0,100216.01,2020-11-29,Excellent,Houston,True
+EMP-5857,Linda Davis,HR,Male,43.0,41635.02,2019-02-16,Average,San Diego,True
+EMP-5858,Michael Moore,Legal,Male,45.0,84001.94,2018-07-15,Average,Los Angeles,False
+EMP-5859,Ali Brown,Engineering,Female,46.0,102113.56,2019-09-02,Good,San Antonio,True
+EMP-5860,Michael Lee,Sales,Female,50.0,55395.35,2016-09-14,Below Average,San Diego,True
+EMP-5861,Thomas Williams,Marketing,Female,36.0,75996.54,2022-04-02,Average,Houston,True
+EMP-5862,Linda Williams,Sales,Female,47.0,66412.15,2019-12-26,Good,Los Angeles,True
+EMP-5863,James Lee,Operations,Female,60.0,61096.51,2016-04-05,Excellent,San Antonio,True
+EMP-5864,Ahmed Taylor,Marketing,Female,45.0,54295.65,2016-01-18,Average,Chicago,True
+EMP-5865,Lisa Lee,Product,Male,33.0,59013.25,2021-10-14,Good,Chicago,True
+EMP-5866,William Williams,Finance,Male,45.0,72446.16,2015-07-28,Average,San Diego,True
+EMP-5867,John Thomas,Product,Male,26.0,71296.2,2015-05-20,Good,Philadelphia,True
+EMP-5868,Fatima Garcia,Engineering,Male,34.0,83935.29,2019-12-02,Average,New York,True
+EMP-5869,Sarah Anderson,Engineering,Male,51.0,91504.04,2020-01-22,Excellent,Phoenix,False
+EMP-5870,David Davis,Engineering,Male,51.0,82398.43,2016-08-03,Good,Philadelphia,True
+EMP-5871,James Miller,Product,Female,50.0,87627.39,2018-06-05,Average,Chicago,True
+EMP-5872,Charles Garcia,HR,Female,39.0,54200.78,2022-12-18,Below Average,Los Angeles,True
+EMP-5873,Charles Miller,Engineering,Male,37.0,97534.26,2022-12-05,Below Average,San Antonio,True
+EMP-5874,Richard Garcia,Sales,Female,56.0,85534.33,2021-05-18,Poor,Phoenix,True
+EMP-5875,William Thomas,Sales,Female,45.0,75027.56,2019-03-06,Below Average,New York,False
+EMP-5876,Jessica Jones,Sales,Male,60.0,73439.44,2022-09-15,Excellent,San Antonio,True
+EMP-5877,Michael Jones,Sales,Female,57.0,91422.08,2015-07-18,Average,San Diego,True
+EMP-5878,Lisa Garcia,Marketing,Non-binary,33.0,49119.18,2015-10-16,Good,Philadelphia,True
+EMP-5879,Patricia Williams,Marketing,Male,48.0,72051.52,2017-07-27,Excellent,New York,True
+EMP-5880,Susan Davis,HR,Female,30.0,37945.69,2022-11-24,Average,Chicago,False
+EMP-5881,Joseph Wilson,Engineering,Male,59.0,108404.51,2017-09-22,Average,Phoenix,True
+EMP-5882,Thomas Smith,Finance,Female,42.0,90462.86,2017-07-13,Excellent,Los Angeles,True
+EMP-5883,Patricia Davis,Legal,Female,54.0,82802.3,2015-05-10,Good,Chicago,False
+EMP-5884,Linda Anderson,Marketing,Male,27.0,,2021-05-21,Good,Chicago,True
+EMP-5885,Sarah Wilson,Operations,Male,52.0,72297.31,2020-08-17,Good,Los Angeles,False
+EMP-5886,Fatima Taylor,Operations,Male,51.0,63176.53,2019-02-02,Below Average,Philadelphia,True
+EMP-5887,William Martin,Sales,Male,50.0,68121.62,2019-12-07,Average,New York,True
+EMP-5888,Thomas Lee,HR,Female,45.0,52269.79,2019-01-13,Below Average,Houston,True
+EMP-5889,Susan Davis,Marketing,Male,60.0,59456.5,2019-12-16,Poor,Chicago,True
+EMP-5890,Sarah Hernandez,Finance,Male,26.0,87534.95,2017-05-28,Average,Chicago,True
+EMP-5891,David Hernandez,Product,Male,26.0,102721.07,2018-06-28,Good,San Antonio,True
+EMP-5892,James Wilson,Legal,Female,49.0,91086.22,2021-06-10,Average,San Diego,True
+EMP-5893,Ahmed Hernandez,Marketing,Female,38.0,57781.57,2019-08-10,Good,Chicago,True
+EMP-5894,Lisa Brown,HR,Female,25.0,66523.09,2017-12-05,Average,Los Angeles,True
+EMP-5895,Sara Williams,Finance,Male,57.0,77635.06,2018-11-14,Below Average,Phoenix,True
+EMP-5896,Susan Davis,Sales,Male,46.0,63010.09,2020-04-10,Poor,Philadelphia,True
+EMP-5897,Joseph Thomas,Product,Female,35.0,104993.02,2017-06-15,Average,New York,True
+EMP-5898,Lisa Thomas,Product,Female,33.0,75173.12,2020-12-19,Average,Houston,True
+EMP-5899,Fatima Anderson,HR,Male,40.0,64285.41,2022-01-16,Average,Los Angeles,True
+EMP-5900,John Martin,Marketing,Male,28.0,69541.18,2019-07-12,Good,Phoenix,True
+EMP-5901,David Thomas,Legal,Male,32.0,105848.71,2017-07-19,,San Diego,True
+EMP-5902,Jessica Johnson,Finance,Female,27.0,71773.82,2020-11-10,Average,Houston,True
+EMP-5903,Ahmed Hernandez,Operations,Male,49.0,60054.03,2020-07-21,Poor,New York,True
+EMP-5904,Linda Taylor,Legal,Male,55.0,86693.21,2016-01-30,Good,Philadelphia,True
+EMP-5905,Richard Miller,Product,Male,54.0,93986.77,2016-10-19,Excellent,Houston,True
+EMP-5906,Ali Williams,Legal,Male,35.0,89116.96,2022-05-13,Good,Los Angeles,True
+EMP-5907,Patricia Moore,Marketing,Male,41.0,58136.85,2020-03-30,Below Average,Los Angeles,True
+EMP-5908,Charles Martin,Finance,Male,60.0,66629.2,2019-11-07,Average,San Antonio,True
+EMP-5909,Robert Miller,Operations,Male,38.0,69891.88,2018-11-26,Good,Houston,True
+EMP-5910,Charles Lee,Marketing,Male,27.0,58029.38,2015-08-06,Good,New York,True
+EMP-5911,Sara Anderson,Product,Female,57.0,108693.52,2017-12-02,Good,San Diego,True
+EMP-5912,Robert Miller,Sales,Male,45.0,72545.23,2017-05-03,Average,Phoenix,True
+EMP-5913,Lisa Lee,Legal,Female,32.0,64883.48,2022-05-07,Good,New York,True
+EMP-5914,Jennifer Taylor,Engineering,Female,54.0,111004.07,2018-05-03,Below Average,San Antonio,True
+EMP-5915,Mary Hernandez,Engineering,Male,57.0,106510.73,2023-02-19,Below Average,New York,True
+EMP-5916,David Brown,Engineering,Male,58.0,87360.42,2020-05-21,Average,Los Angeles,True
+EMP-5917,Fatima Williams,Engineering,Male,27.0,105931.11,2017-08-02,Good,Chicago,True
+EMP-5918,Robert Johnson,Engineering,Female,27.0,101454.37,2022-11-26,Average,Los Angeles,True
+EMP-5919,Ali Thomas,Engineering,Male,49.0,131105.03,2020-12-31,Excellent,Los Angeles,True
+EMP-5920,Sarah Davis,Operations,Female,45.0,54429.56,2019-08-06,Below Average,San Antonio,True
+EMP-5921,Linda Miller,Product,Female,57.0,82420.31,2023-01-21,Good,Chicago,True
+EMP-5922,Karen Hernandez,Legal,Male,50.0,64040.9,2015-05-04,Good,Phoenix,True
+EMP-5923,Thomas Miller,Legal,Female,59.0,85666.22,2017-06-14,Excellent,Houston,False
+EMP-5924,Richard Johnson,Legal,Male,57.0,70629.58,2019-08-08,Below Average,New York,True
+EMP-5925,Jennifer Martin,Marketing,Non-binary,28.0,64721.09,2015-05-25,Average,San Diego,True
+EMP-5926,Barbara Moore,HR,Male,55.0,57290.94,2015-06-03,Excellent,Los Angeles,True
+EMP-5927,Robert Jones,Engineering,Female,26.0,98113.91,2016-05-14,,New York,True
+EMP-5928,Barbara Brown,Marketing,Female,40.0,71456.02,2017-03-31,Good,New York,True
+EMP-5929,Joseph Hernandez,Marketing,Female,56.0,45003.13,2022-02-17,,New York,True
+EMP-5930,John Taylor,HR,Non-binary,39.0,65027.2,2017-07-13,Average,New York,True
+EMP-5931,Robert Williams,Product,Male,27.0,91709.13,2019-11-08,Good,Houston,True
+EMP-5932,Joseph Anderson,Sales,Female,29.0,61269.61,2019-04-13,Excellent,Chicago,True
+EMP-5933,Patricia Wilson,Operations,Male,37.0,48284.4,2020-10-24,Good,Los Angeles,True
+EMP-5934,Susan Lee,Operations,Male,46.0,45398.86,2022-11-07,Average,New York,False
+EMP-5935,William Wilson,Sales,Female,51.0,71433.77,2019-10-27,Below Average,Chicago,True
+EMP-5936,David Davis,Engineering,Female,56.0,125797.01,2020-02-08,Below Average,New York,True
+EMP-5937,Richard Brown,Marketing,Male,58.0,55747.65,2018-10-13,Good,Philadelphia,True
+EMP-5938,Thomas Smith,Marketing,Female,45.0,79676.75,2017-11-18,Below Average,Philadelphia,True
+EMP-5939,Ahmed Smith,Finance,Male,50.0,66568.72,2020-06-19,Good,Chicago,True
+EMP-5940,Lisa Miller,Sales,Male,39.0,78248.95,2015-03-29,Average,Los Angeles,True
+EMP-5941,Sara Brown,Operations,Female,60.0,44307.12,2019-06-11,,Los Angeles,True
+EMP-5942,Barbara Thomas,Finance,Non-binary,55.0,69703.99,2015-07-16,Excellent,Philadelphia,True
+EMP-5943,Jessica Thomas,Engineering,Female,50.0,76881.15,2020-01-04,,Chicago,True
+EMP-5944,John Smith,Legal,Male,34.0,91771.15,2020-06-13,,Houston,True
+EMP-5945,Joseph Davis,HR,Male,47.0,51532.42,2015-05-03,Below Average,Los Angeles,True
+EMP-5946,John Moore,Marketing,Female,32.0,60918.13,2022-09-24,Excellent,San Antonio,True
+EMP-5947,Sara Wilson,Engineering,Female,38.0,103054.56,2016-07-06,Good,Los Angeles,True
+EMP-5948,Mary Moore,HR,Male,55.0,59812.8,2020-11-22,Good,Los Angeles,True
+EMP-5949,Barbara Miller,Engineering,Male,39.0,96904.38,2018-09-17,Good,Phoenix,True
+EMP-5194,Thomas Davis,Marketing,Female,57.0,68327.34,2016-01-28,Good,Houston,False
+EMP-5199,Mary Miller,HR,Non-binary,51.0,69900.13,2019-04-28,Below Average,Chicago,True
+EMP-5239,Joseph Jones,Operations,Male,49.0,58442.11,2022-04-27,Good,Philadelphia,True
+EMP-5853,Jessica Lee,Marketing,Female,46.0,52599.94,2022-02-13,Excellent,Los Angeles,True
+EMP-5783,Thomas Davis,Legal,Female,49.0,82517.76,2016-05-25,Good,Phoenix,True
+EMP-5383,Robert Anderson,Sales,Male,56.0,83157.8,2017-09-21,Good,Houston,True
+EMP-5243,Ali Martin,Operations,Male,33.0,69520.94,2019-11-20,Excellent,Philadelphia,True
+EMP-5674,Thomas Wilson,Marketing,Male,58.0,69514.63,2021-11-11,Good,Los Angeles,True
+EMP-5559,Lisa Davis,Marketing,Female,56.0,66701.2,2022-04-13,Good,Houston,False
+EMP-5198,Lisa Lee,Product,Female,35.0,74188.9,2020-12-11,Good,Phoenix,True
+EMP-5298,Michael Garcia,Legal,Female,23.0,82020.22,2018-11-27,Average,New York,True
+EMP-5740,John Thomas,Operations,Female,39.0,61834.48,2020-06-30,Average,Philadelphia,False
