@@ -1,0 +1,12 @@
+DATA TRANSFORMATION REPORT
+Timestamp: 2026-03-27 01:57:25
+File: employee_data.csv
+------------------------------
+Step 1: Fixed gender using Fill with Mode (Most Frequent)
+Step 2: Fixed age using Drop Rows
+Step 3: Fixed salary using Fill with Mean/Median
+Step 4: Fixed performance_score using Fill with Mode (Most Frequent)
+Step 5: Removed duplicate rows
+Step 6: Standardized name using Uppercase
+Step 7: Standardized gender using Lowercase
+Step 8: Standardized city using Uppercase

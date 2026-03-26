@@ -1,6 +1,8 @@
 import streamlit as st
 import pandas as pd
 import io
+import matplotlib.pyplot as plt
+import seaborn as sns
 
 # this is setup for title 
 st.set_page_config(page_title="Data Manager app", layout="wide")
@@ -255,8 +257,7 @@ elif page == "Visualize":
             y_axis = st.selectbox("3. Select Y Axis (Numbers):", num_cols)
 
 
-        import matplotlib.pyplot as plt
-        import seaborn as sns
+     
 
         fig, ax = plt.subplots(figsize=(10, 5))
 

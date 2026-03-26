@@ -1,0 +1,142 @@
+import streamlit as st
+import pandas as pd
+
+st.set_page_config(page_title="CW Data Visualizer", layout="wide")
+
+st.title("AI-Assisted Data Wrangler & Visualizer")
+st.write("Upload a CSV or Excel file to begin.")
+
+uploaded_file = st.file_uploader(
+    "Choose a file",
+    type=["csv", "xlsx"]
+)
+
+if uploaded_file is not None:
+    if uploaded_file.name.endswith(".csv"):
+        df = pd.read_csv(uploaded_file)
+    else:
+        df = pd.read_excel(uploaded_file)
+
+    st.subheader("Dataset Preview")
+    st.dataframe(df.head())
+
+    st.subheader("Dataset Information")
+    st.write("Shape:", df.shape)
+    st.write("Columns:", list(df.columns))
+    st.write("Data Types:")
+    st.write(df.dtypes)
+
+    st.subheader("Data Quality Check")
+    missing_values = df.isnull().sum()
+    st.write("Missing values per column:")
+    st.write(missing_values)
+
+    duplicate_count = df.duplicated().sum()
+    st.write("Number of duplicate rows:", duplicate_count)
+
+    st.subheader("Cleaning Tools")
+
+    if st.checkbox("Remove duplicate rows", key="remove_duplicates"):
+        df = df.drop_duplicates()
+        st.write("Duplicate rows removed.")
+
+    if st.checkbox("Fill missing values", key="fill_missing"):
+        fill_value = st.text_input(
+            "Enter value to fill missing cells",
+            "0",
+            key="fill_value_input"
+        )
+        df = df.fillna(fill_value)
+        st.write("Missing values filled.")
+
+    st.subheader("Cleaned Dataset Preview")
+    st.dataframe(df.head())
+
+    st.subheader("Transformation Tools")
+
+    selected_columns = st.multiselect(
+        "Select columns to keep",
+        df.columns,
+        key="selected_columns"
+    )
+
+    if selected_columns:
+        df = df[selected_columns]
+
+    st.subheader("Transformed Dataset Preview")
+    st.dataframe(df.head())
+
+    numeric_columns = df.select_dtypes(include=["number"]).columns
+
+    if len(numeric_columns) > 0:
+        filter_column = st.selectbox(
+            "Choose column to filter",
+            numeric_columns,
+            key="filter_column"
+        )
+
+        filter_value = st.number_input(
+            "Show rows where value is greater than:",
+            key="filter_value"
+        )
+
+        df = df[df[filter_column] > filter_value]
+
+        st.subheader("Filtered Dataset Preview")
+        st.dataframe(df.head())
+    else:
+        st.warning("No numeric columns available for filtering.")
+
+    st.subheader("Visualization Tools")
+
+    numeric_columns = df.select_dtypes(include=["number"]).columns
+
+    if len(df.columns) > 0 and len(numeric_columns) > 0:
+        x_column = st.selectbox(
+            "Select X-axis column",
+            df.columns,
+            key="x_column"
+        )
+
+        y_column = st.selectbox(
+            "Select Y-axis column",
+            numeric_columns,
+            key="y_column"
+        )
+
+        st.bar_chart(df.set_index(x_column)[y_column])
+    else:
+        st.warning("Not enough suitable columns for visualization.")
+
+    st.subheader("Export Dataset")
+
+    csv = df.to_csv(index=False).encode("utf-8")
+
+    st.download_button(
+        label="Download cleaned data as CSV",
+        data=csv,
+        file_name="cleaned_data.csv",
+        mime="text/csv"
+    )
+    st.download_button(
+        label="Download cleaned data as excel",
+        data=csv,
+        file_name="cleaned_data.csv",
+        mime="text/csv"
+    )
+
+
+-i have this code and i need to upgrade it with this functions:
+Tell me how I can add function show me every function step my step what id does and what value I got.  
+
+1. Fill missing values for each coloum - I should able to fill missing values for each coloumn 
+2. Fix filter - I should able to filter strings as well 
+3. Add option to select chart type - i should able to select type of charts suchs as bar chart, pie cahrt, line chart, a 
+4. Add tabs to each module - each model cleanign visualization, should entered with tabs 
+5. Chart information  - it should give information about analytics such as highsest one this, lowest one this and etc.
+
+
+
+"how to add export to excel"
+
+
